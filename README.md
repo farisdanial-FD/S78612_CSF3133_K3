@@ -20,11 +20,11 @@
 
 This repository contains HTML, CSS, and JavaScript coursework and lab exercises. The portfolio homepage organizes links to interactive pages, supporting files, validation screenshots, and output examples by lab.
 
-- **6 labs**
-- **56 lab assignment HTML pages** (Labs 1–6; excludes the main portfolio page)
-- **10 external CSS stylesheets**
-- **8 JavaScript files**
-- **32 screenshots total**: 24 validation screenshots and 8 Lab 6 output screenshots
+- **7 labs**
+- **66 lab assignment HTML pages** (Labs 1–7; excludes the main portfolio page)
+- **20 external CSS stylesheets**
+- **14 JavaScript files**
+- **34 screenshots total**: 26 validation screenshots and 8 Lab 6 output screenshots
 
 ## Lab Contents
 
@@ -35,7 +35,8 @@ This repository contains HTML, CSS, and JavaScript coursework and lab exercises.
 | [`Lab 3/`](https://github.com/farisdanial-FD/S78612_CSF3133_K3/tree/main/Lab%203) | Block and inline elements, divs, HTML entities, HTML5 inputs, and output elements | 10 HTML | 9 validation screenshots |
 | [`Lab 4/`](https://github.com/farisdanial-FD/S78612_CSF3133_K3/tree/main/Lab%204) | CSS, page structure, navigation, video, Visit Terengganu, and e-Café Campus | 11 HTML + 3 CSS | 4 validation screenshots |
 | [`Lab 5/`](https://github.com/farisdanial-FD/S78612_CSF3133_K3/tree/main/Lab%205) | CSS styling, background images, navigation, tables, bookstore, food, and UMT website | 10 HTML + 4 CSS + 2 images | 4 validation screenshots |
-| [`Lab6/`](https://github.com/farisdanial-FD/S78612_CSF3133_K3/tree/main/Lab6) | JavaScript, DOM, events, forms, games, and a grade calculator | 14 HTML + 3 CSS + 8 JS | 8 output screenshots |
+| [`Lab 6/`](https://github.com/farisdanial-FD/S78612_CSF3133_K3/tree/main/Lab%206) | JavaScript, DOM, events, forms, games, and a grade calculator | 14 HTML + 3 CSS + 8 JS | 8 output screenshots |
+| [`Lab 7/`](https://github.com/farisdanial-FD/S78612_CSF3133_K3/tree/main/Lab%207) | CSS image effects, forms, navigation, slideshows, profile cards, progress bars, collapsible sections, and interactive project pages | 10 HTML + 10 CSS + 6 JS + ZIP | 2 validation screenshots |
 
 ### Assignment Pages
 
@@ -45,10 +46,13 @@ This repository contains HTML, CSS, and JavaScript coursework and lab exercises.
 - **Lab 4:** `lab4.html`, `lab4_ExerA.html`, `lab4_ExerB.html`, `Class.html`, `Teks.html`, `structure.html`, `navigation.html`, `stail.html`, `stailID.html`, `stailLink.html`, `video.html`
 - **Lab 5:** `bgImage.html`, `external.html`, `food.html`, `inline.html`, `internal.html`, `link.html`, `navigation.html`, `shop.html`, `table.html`, `umt.html`
 - **Lab 6:** `changelight.html`, `datetimejs.html`, `disable-right-click.html`, `extjavascript.html`, `firstjs.html`, `firstjs-formatted.html`, `firstjs-6.4.html`, `form-validation.html`, `grade.html`, `guess-number.html`, `index.html`, `lab6_ExerA.html`, `multiplication-table.html`, `numeric-validation.html`
+- **Lab 7:** `transparent-image-text.html`, `form-on-image.html`, `side-navigation.html`, `slideshow.html`, `profile-card.html`, `progress-bar.html`, `collapsible.html`, `lab7_ExerA.html`, `lab7_ExerB.html`, `index.html`
 
 Lab 4 includes the stylesheets `style.css`, `style_ExerA.css`, and `cafe.css`. Lab 5 includes `style.css`, `food.css`, `shop.css`, and `umt.css`, along with the image assets `books.jpg` and `header-bg.jpg`. Lab 5 validation screenshots (`validation_food_html.png`, `validation_food_css.png`, `validation_shop_html.png`, and `validation_shop_css.png`) are available in the portfolio gallery.
 
 Lab 6 includes the stylesheets `game.css`, `grade.css`, and `style.css`, along with the JavaScript files `form-validation.js`, `game.js`, `grade.js`, `guess-number.js`, `message.js`, `multiplication-table.js`, `numeric-validation.js`, and `script.js`. Its visual assets are `paper.png`, `rock.png`, and `scissors.png` for the game, plus `pic_bulboff.gif` and `pic_bulbon.gif` for the light-bulb exercise. The portfolio gallery features 8 example output screenshots for the game and grade calculator; these are not validation screenshots.
+
+Lab 7 contains seven focused CSS and interaction exercises—transparent image text, image-backed forms, side navigation, slideshows, profile cards, progress bars, and collapsible sections—plus three larger pages: EcoKampus Volunteer Day, KampusFit Club, and Pesisir — Terengganu Field Notes. The folder includes 10 HTML pages, 10 CSS stylesheets, 6 JavaScript files, 16 JPG image assets, two updated Nu Html Checker screenshots reporting no errors or warnings for Exercises A and B, and the downloadable `Lab7_Project.zip` archive.
 
 Lab 3 does not yet have a validation screenshot for `inattribute5.html`.
 
