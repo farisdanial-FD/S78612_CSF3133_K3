@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Automatic Slideshow | Lab 7.4</title>
+  <link rel="stylesheet" href="slideshow.css">
+  <script src="slideshow.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Lab 7.4</p>
+      <h1>Automatic Slideshow</h1>
+      <p>The image changes every three seconds.</p>
+    </header>
+
+    <section class="slideshow-container" id="slides" aria-label="Nature slideshow">
+      <figure class="slide">
+        <img src="image1.jpg" alt="Golden sun setting over the sea">
+        <figcaption>Coastal sunset</figcaption>
+      </figure>
+      <figure class="slide" hidden>
+        <img src="image2.jpg" alt="Blue ridges above a lake at dawn">
+        <figcaption>Mountain lake</figcaption>
+      </figure>
+      <figure class="slide" hidden>
+        <img src="image3.jpg" alt="Pine silhouettes along a forest lake">
+        <figcaption>Forest morning</figcaption>
+      </figure>
+    </section>
+
+    <div class="slideshow-controls">
+      <p id="slide-count">Image 1 of 3</p>
+      <button id="toggle-slideshow" type="button" aria-controls="slides">Pause</button>
+    </div>
+  </main>
+</body>
+</html>

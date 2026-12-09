@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EcoKampus Volunteer Day | Lab 7 Exercise A</title>
+  <link rel="stylesheet" href="lab7_ExerA.css">
+  <script src="lab7_ExerA.js" defer></script>
+</head>
+<body>
+  <!--
+    Error 1 (Line 8): position: static does not anchor the absolute title. Use relative.
+    Error 2 (Line 12): rgb(0, 0, 0) is opaque. Use rgba() for a translucent overlay.
+    Error 3 (Line 39): The HTML class is slide, not slides. Select .slide.
+    Error 4 (Lines 43 to 45): Incrementing before display and wrapping to 1 skips
+      the first slide and can read an undefined slide. Use indices 0 to length minus 1.
+    Error 5 (Line 46): showSlides() runs immediately. Pass showSlides without () to setTimeout.
+    Error 6 (Line 51): IDs are case-sensitive. The button ID is join, not Join.
+    Error 7 (Lines 52 to 53): <= 100 allows another 10 at 100. Cap the value at 100.
+    Error 8 (Line 54): A nonzero CSS width needs a unit. Append % to the percentage.
+    Error 9 (Line 58): collapsible is a class. Use .collapsible and select all FAQ buttons.
+    Error 10 (Line 61): = assigns a value instead of comparing it. Read the panel's
+      hidden state and toggle it without assigning inside the condition.
+  -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Fixed left navigation; the main content has a matching left margin. -->
+  <aside class="site-rail" aria-label="EcoKampus sidebar">
+    <a class="brand" href="#event" aria-label="EcoKampus Volunteer Day, back to the banner">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+        <rect width="40" height="40" rx="13" fill="currentColor"/>
+        <path d="M13 26c-3-8 4-13 15-13 0 10-4 16-13 14m-3 3 11-11" fill="none" stroke="#eaf5bb" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-text">EcoKampus<small>STUDENT INITIATIVE</small></span>
+    </a>
+    <nav class="side-nav" aria-label="On this page">
+      <p class="rail-label">ON THIS PAGE</p>
+      <a href="#event"><span class="link-index" aria-hidden="true">01</span> Event</a>
+      <a href="#gallery"><span class="link-index" aria-hidden="true">02</span> Gallery</a>
+      <a href="#registration"><span class="link-index" aria-hidden="true">03</span> Join</a>
+      <a href="#faq"><span class="link-index" aria-hidden="true">04</span> FAQ</a>
+    </nav>
+    <p class="rail-note">LAB EXERCISE 7 <strong>Problem A</strong></p>
+  </aside>
+
+  <main id="main" tabindex="-1">
+    <!-- The title is centered on the banner using absolute positioning and rgba. -->
+    <header id="event" class="banner" tabindex="-1">
+      <img class="banner-image" src="banner.jpg" width="1376" height="768" alt="Student volunteers walking along a Malaysian beach with clean-up bags" fetchpriority="high">
+      <div class="banner-text">
+        <p class="eyebrow">COASTAL CARE · STUDENT VOLUNTEERING</p>
+        <h1>EcoKampus <span>Volunteer Day</span></h1>
+        <p class="banner-description">A morning for cleaner shores and greener campus spaces.</p>
+        <a class="button hero-button" href="#registration">Join the clean-up <span aria-hidden="true">↓</span></a>
+      </div>
+    </header>
+
+    <div class="page-content">
+      <dl class="event-strip">
+        <div><dt>THE FOCUS</dt><dd>Beach &amp; campus care</dd></div>
+        <div><dt>WHO CAN JOIN</dt><dd>UMT students</dd></div>
+        <div><dt>DEMO CAPACITY</dt><dd>10 volunteer spots</dd></div>
+      </dl>
+
+      <!-- Three local photos rotate every three seconds; controls also work by keyboard. -->
+      <section class="content-section" id="gallery" tabindex="-1">
+        <div class="section-heading">
+          <p class="eyebrow">01 / IN ACTION</p>
+          <h2>Small acts, cleaner shores.</h2>
+          <p>See what a volunteer morning can look like, from the beach to the recycling booth.</p>
+        </div>
+        <div class="slideshow" role="group" aria-label="Volunteer activity slideshow">
+          <div id="activity-slides">
+            <figure class="slide is-active">
+              <img src="photo1.jpg" width="1376" height="768" alt="Volunteers collecting litter from the sand">
+              <figcaption><span>COASTAL CARE</span>Beach clean-up</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="photo2.jpg" width="1376" height="768" alt="Students planting a young tree in a campus garden">
+              <figcaption><span>GREEN CAMPUS</span>Tree planting</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="photo3.jpg" width="1376" height="768" alt="Students sorting recyclable bottles at an outdoor booth">
+              <figcaption><span>WASTE SORTING</span>Recycling booth</figcaption>
+            </figure>
+          </div>
+          <div class="slideshow-controls">
+            <div class="arrow-buttons">
+              <button id="previous-slide" type="button" aria-controls="activity-slides" aria-label="Previous photo">←</button>
+              <button id="next-slide" type="button" aria-controls="activity-slides" aria-label="Next photo">→</button>
+            </div>
+            <span id="slide-count">01 / 03</span>
+            <button id="toggle-slideshow" class="text-button" type="button" aria-controls="activity-slides">Pause</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Registration adds one of ten demo spots per click, with a reset. -->
+      <section class="content-section registration" id="registration" tabindex="-1">
+        <div class="section-heading">
+          <p class="eyebrow">02 / TAKE PART</p>
+          <h2>Volunteer registration progress</h2>
+          <p>Try reserving a spot. Each click adds one volunteer to this local demo.</p>
+        </div>
+        <div class="progress-card">
+          <div class="progress-summary">
+            <span id="registration-label">Spots filled</span>
+            <strong id="registration-percent">0%</strong>
+          </div>
+          <div class="progress-track" id="registration-meter" role="progressbar" aria-labelledby="registration-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="registration-fill" class="progress-fill"></div>
+          </div>
+          <p class="progress-status" id="registration-status" role="status">0 of 10 spots filled.</p>
+          <div class="progress-actions">
+            <button class="button join-button" id="join" type="button">Join as Volunteer</button>
+            <button class="button reset-button" id="reset" type="button">Reset</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Each question has a separate answer and its own expanded state. -->
+      <section class="content-section faq" id="faq" tabindex="-1">
+        <div class="section-heading">
+          <p class="eyebrow">03 / GOOD TO KNOW</p>
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-item">
+          <h3><button class="collapsible" type="button" aria-controls="faq-one" aria-expanded="false">Who can join?</button></h3>
+          <div class="faq-answer" id="faq-one" hidden><p>All UMT students are welcome.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="collapsible" type="button" aria-controls="faq-two" aria-expanded="false">What should I bring?</button></h3>
+          <div class="faq-answer" id="faq-two" hidden><p>Bring a reusable water bottle, a hat and covered shoes.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="collapsible" type="button" aria-controls="faq-three" aria-expanded="false">Do I need prior experience?</button></h3>
+          <div class="faq-answer" id="faq-three" hidden><p>No. A team lead will explain the activities and how to sort the litter before the clean-up.</p></div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      <p><strong>EcoKampus.</strong> Lab demo · Images are illustrative.</p>
+      <a href="#event">Back to top ↑</a>
+    </footer>
+  </main>
+</body>
+</html>

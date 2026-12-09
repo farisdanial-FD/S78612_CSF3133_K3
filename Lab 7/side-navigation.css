@@ -1,0 +1,63 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #edf3f7; color: #162d40; font: 1rem/1.55 Arial, sans-serif; }
+
+/* Keep the navigation fixed on the left as the content scrolls. */
+.side-nav {
+  position: fixed;
+  z-index: 1;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  display: grid;
+  gap: 8px;
+  width: 200px;
+  padding: 12px;
+  border-radius: 0 10px 10px 0;
+  background: #203c54;
+  box-shadow: 0 4px 14px rgba(22, 45, 64, 0.16);
+}
+
+.side-nav a {
+  display: block;
+  padding: 10px;
+  border-radius: 6px;
+  background: #345773;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.side-nav a:hover, .side-nav a:focus-visible { background: #47718e; }
+.side-nav a:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+.content { margin-left: 220px; max-width: 1060px; padding: 28px 24px; }
+.eyebrow { margin: 0; color: #456681; font-size: 0.8rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.1em; }
+h1 { margin: 4px 0; }
+header p:last-child { margin-top: 4px; }
+
+section {
+  min-height: 52vh;
+  margin: 20px 0;
+  padding: clamp(20px, 5vw, 50px);
+  border: 1px solid #d5e1ea;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0 3px 10px rgba(22, 45, 64, 0.07);
+  scroll-margin-top: 20px;
+}
+
+section h2 { margin-top: 0; }
+section:target { border-color: #537593; }
+
+/* Switch to a small sticky menu so the links don't cover mobile content. */
+@media (max-width: 640px), (max-height: 280px) {
+  .side-nav { position: sticky; top: 0; transform: none; width: auto; border-radius: 0; grid-template-columns: repeat(2, 1fr); }
+  .content { margin-left: 0; padding: 20px 16px; }
+  section { scroll-margin-top: 126px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .side-nav a { transition: none; }
+}

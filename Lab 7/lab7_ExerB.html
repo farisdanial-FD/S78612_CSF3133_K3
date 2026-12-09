@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KampusFit Club | Lab 7 Exercise B</title>
+  <link rel="stylesheet" href="lab7_ExerB.css">
+  <script src="lab7_ExerB.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Fixed left navigation with links to the three main sections. -->
+  <aside class="site-rail" aria-label="KampusFit sidebar">
+    <a class="brand" href="#top" aria-label="KampusFit Club, back to the banner">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+        <rect width="40" height="40" rx="10" fill="#ffb46e"/>
+        <path d="M22.8 9 11 22h8l-1.8 9L29 18h-8l1.8-9Z" fill="#241b34"/>
+      </svg>
+      <span class="brand-text">KampusFit<small>CAMPUS FITNESS CLUB</small></span>
+    </a>
+    <nav class="side-nav" aria-label="On this page">
+      <p class="rail-label">THE CLUB</p>
+      <a href="#about"><span class="link-index" aria-hidden="true">01</span> About</a>
+      <a href="#coach"><span class="link-index" aria-hidden="true">02</span> Coach</a>
+      <a href="#join"><span class="link-index" aria-hidden="true">03</span> Join</a>
+    </nav>
+    <p class="rail-note">LAB EXERCISE 7 <strong>Problem B</strong></p>
+  </aside>
+
+  <main id="main" tabindex="-1">
+    <!-- A centered translucent panel makes the title readable on the image. -->
+    <header class="club-banner" id="top" tabindex="-1">
+      <img src="kampusfit-banner.jpg" class="banner-image" width="1376" height="768" alt="Students running together on an outdoor campus track" fetchpriority="high">
+      <div class="banner-overlay">
+        <p class="eyebrow">CAMPUS FITNESS · ALL LEVELS</p>
+        <h1>KampusFit <span>Club</span></h1>
+        <p>Find your pace. Train together.</p>
+        <a class="button hero-button" href="#join">Join the club <span aria-hidden="true">↓</span></a>
+      </div>
+    </header>
+
+    <div class="page-content">
+      <!-- Club introduction and the three available activities. -->
+      <section class="about-section" id="about" tabindex="-1">
+        <div class="section-heading">
+          <p class="eyebrow">01 / ABOUT THE CLUB</p>
+          <h2>Move at your own pace.</h2>
+          <p>We’re a student club for anyone who wants to get moving. Come for a first easy run, learn basic strength exercises, or take a break from classes with a group stretch.</p>
+        </div>
+        <ul class="activity-list" aria-label="Club activities">
+          <li><span>01</span> Easy runs</li>
+          <li><span>02</span> Strength basics</li>
+          <li><span>03</span> Group stretching</li>
+        </ul>
+      </section>
+
+      <!-- The fictional coach profile includes three social links and Contact. -->
+      <section class="content-section" id="coach" tabindex="-1">
+        <div class="section-heading">
+          <p class="eyebrow">02 / YOUR COACH</p>
+          <h2>Meet the coach.</h2>
+        </div>
+        <article class="coach-card" aria-labelledby="coach-name">
+          <img class="coach-photo" src="kampusfit-coach.jpg" width="480" height="480" alt="Illustrative portrait of coach Nur Amirah in a navy sports hijab" loading="lazy">
+          <div class="coach-details">
+            <h3 id="coach-name">Nur Amirah</h3>
+            <p class="coach-title">Campus Fitness Coach</p>
+            <p>Amirah leads beginner-friendly campus sessions and helps members build a training routine they can keep up with.</p>
+            <ul class="social-links" aria-label="Example social media links">
+              <li><a href="https://www.instagram.com/">Instagram <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://www.youtube.com/">YouTube <span aria-hidden="true">↗</span></a></li>
+              <li><a href="https://www.facebook.com/">Facebook <span aria-hidden="true">↗</span></a></li>
+            </ul>
+            <a class="button contact-button" href="mailto:coach@kampusfit.example">Contact</a>
+            <p class="profile-note">Demo profile and contact details.</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- All four fields are required. The live meter is above the fields. -->
+      <section id="join" class="content-section join-panel" tabindex="-1">
+        <div class="join-copy section-heading">
+          <p class="eyebrow">03 / JOIN THE CLUB</p>
+          <h2>Start with one session.</h2>
+          <p>Choose an activity you’d like to try. Every field you fill adds 25% to the progress bar.</p>
+        </div>
+        <form class="membership-form" id="membership-form">
+          <h3>Membership sign-up</h3>
+          <p class="form-hint">All fields are required. Use sample details for this demo.</p>
+
+          <div class="form-progress">
+            <div class="progress-summary"><span id="form-progress-label">Form progress</span><strong id="form-percent">0%</strong></div>
+            <div class="progress-track" id="form-meter" role="progressbar" aria-labelledby="form-progress-label" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div id="form-fill" class="progress-fill"></div>
+            </div>
+            <p id="ready-message" role="status"></p>
+          </div>
+
+          <div class="form-fields">
+            <div class="field">
+              <label for="member-name">Name</label>
+              <input id="member-name" type="text" name="name" autocomplete="name" placeholder="e.g. Aina" required>
+            </div>
+            <div class="field">
+              <label for="member-email">Email</label>
+              <input id="member-email" type="email" name="email" autocomplete="email" placeholder="name@example.com" required>
+            </div>
+            <div class="field">
+              <label for="member-phone">Phone number</label>
+              <input id="member-phone" type="tel" name="phone" autocomplete="tel" placeholder="012 345 6789" required>
+            </div>
+            <div class="field">
+              <label for="member-activity">Preferred activity</label>
+              <select id="member-activity" name="activity" required>
+                <option value="">Choose an activity</option>
+                <option value="running">Easy runs</option>
+                <option value="strength">Strength basics</option>
+                <option value="stretching">Group stretching</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <button class="button submit-button" type="submit">Sign up <span aria-hidden="true">→</span></button>
+            <button class="button clear-button" type="reset">Clear</button>
+          </div>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </section>
+    </div>
+
+    <footer class="site-footer">
+      <p><strong>KampusFit.</strong> Lab demo · Images are illustrative.</p>
+      <a href="#top">Back to top ↑</a>
+    </footer>
+  </main>
+</body>
+</html>

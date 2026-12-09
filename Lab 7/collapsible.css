@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+body { margin: 0; display: grid; justify-items: center; align-content: start; min-height: 100vh; padding: clamp(24px, 8vw, 72px) 16px; background: #eef3f9; color: #20354a; font: 1rem/1.55 Arial, sans-serif; }
+.container { width: min(100%, 540px); padding: clamp(20px, 5vw, 30px); border: 1px solid #d6e2ee; border-radius: 14px; background: white; box-shadow: 0 10px 24px rgba(32, 53, 74, 0.09); }
+.eyebrow { margin: 0; color: #315f87; font-size: 0.8rem; font-weight: bold; text-transform: uppercase; letter-spacing: 0.08em; }
+h1 { margin: 4px 0 16px; font-size: clamp(1.5rem, 5vw, 2rem); }
+
+.collapsible {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 15px;
+  border: 0;
+  border-radius: 6px;
+  background-color: #255d8c;
+  color: white;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.collapsible::after { content: "+"; font-weight: bold; }
+.collapsible[aria-expanded="true"] { border-radius: 6px 6px 0 0; }
+.collapsible[aria-expanded="true"]::after { content: "\2212"; }
+.collapsible:hover { background-color: #17436c; }
+.collapsible:focus-visible { outline: 3px solid #397bac; outline-offset: 2px; }
+.content {
+  display: none;
+  overflow: hidden;
+  padding: 14px 15px;
+  border: 1px solid #d6e2ee;
+  border-top: 0;
+  border-radius: 0 0 6px 6px;
+  background-color: #f3f7fc;
+}
+.content p { margin: 0; }

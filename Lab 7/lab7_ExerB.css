@@ -1,0 +1,163 @@
+/* KampusFit colors and spacing. */
+:root {
+  --ink: #271d34;
+  --muted: #594c64;
+  --night: #231a30;
+  --orange: #ffb46e;
+  --paper: #faf6f0;
+  --surface: #fffdfa;
+  --line: #ded3df;
+  --rail-width: clamp(10.2rem, 15.7vw, 13.5rem);
+  --gutter: clamp(1rem, 5vw, 4.8rem);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 system-ui, sans-serif; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+button, input, select { color: inherit; font: inherit; }
+button { cursor: pointer; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #895296; outline-offset: 3px; }
+h1, h2, h3, p { margin: 0; }
+main [id][tabindex] { scroll-margin-top: 1.2rem; }
+
+/* Leave space for the fixed navigation rather than positioning it over content. */
+.skip-link { position: fixed; z-index: 5; top: .75rem; left: .75rem; padding: .55rem .8rem; background: var(--surface); transform: translateY(-175%); }
+.skip-link:focus { transform: none; }
+.site-rail {
+  position: fixed;
+  z-index: 2;
+  inset: 0 auto 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2.05rem;
+  width: var(--rail-width);
+  padding: 1.55rem .85rem 1rem;
+  overflow-y: auto;
+  background: var(--night);
+  color: #fff8f0;
+}
+.site-rail a:focus-visible { outline-color: var(--orange); }
+.brand { display: flex; align-items: center; gap: .57rem; text-decoration: none; }
+.brand-mark { width: 2.5rem; height: 2.5rem; flex: none; }
+.brand-text { font-size: clamp(.95rem, 1.52vw, 1.25rem); font-weight: 850; line-height: 1.05; letter-spacing: -.045em; }
+.brand-text small { display: block; margin-top: .31rem; font-size: .55rem; font-weight: 700; line-height: 1.42; letter-spacing: .09em; color: #e8d5ea; }
+.rail-label, .rail-note { font-size: .65rem; font-weight: 750; letter-spacing: .11em; color: #e0d0e3; }
+.rail-label { margin: 0 .65rem .55rem; }
+.side-nav { display: grid; gap: .24rem; }
+.side-nav a { display: flex; align-items: center; gap: .58rem; padding: .57rem .64rem; border-radius: .38rem; font-size: .91rem; font-weight: 700; text-decoration: none; }
+.side-nav a:hover, .side-nav a:focus-visible { background: #403149; }
+.link-index { color: var(--orange); font-size: .65rem; }
+.rail-note { margin-top: auto; border-top: 1px solid #56445f; padding: .75rem .25rem 0; }
+.rail-note strong { display: block; margin-top: .12rem; color: #fff8f0; letter-spacing: 0; }
+main { min-width: 0; margin-left: var(--rail-width); }
+
+/* Full-width image and semi-transparent centered title card. */
+.club-banner { position: relative; isolation: isolate; min-height: clamp(27rem, 47vw, 38rem); display: grid; place-items: center; padding: 2rem var(--gutter); overflow: hidden; background: #4a3349; }
+.banner-image { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 48%; }
+.banner-overlay {
+  width: 100%;
+  max-width: 45.5rem;
+  padding: clamp(1.25rem, 3.6vw, 3.35rem) clamp(.65rem, 3vw, 2.4rem);
+  border: 1px solid rgba(255, 255, 255, .26);
+  border-top: 4px solid var(--orange);
+  border-radius: .6rem;
+  background: rgba(32, 22, 45, .84);
+  color: #fff8f0;
+  text-align: center;
+}
+.eyebrow { color: #77481e; font-size: .71rem; font-weight: 800; line-height: 1.4; letter-spacing: .115em; }
+.banner-overlay .eyebrow, .join-copy .eyebrow { color: var(--orange); }
+h1 { margin: .58rem 0 .65rem; font-size: clamp(1.9rem, 6.2vw, 5.63rem); font-weight: 900; line-height: .99; letter-spacing: -.07em; }
+h1 span { color: var(--orange); }
+.banner-overlay > p:not(.eyebrow) { color: #fff1e5; font-size: clamp(.93rem, 1.6vw, 1.23rem); }
+.button { display: inline-flex; align-items: center; justify-content: center; gap: .58rem; min-height: 2.7rem; padding: .55rem .92rem; border: 1px solid transparent; border-radius: .4rem; font-weight: 750; line-height: 1.3; text-decoration: none; }
+.hero-button { margin-top: 1.22rem; background: var(--orange); color: var(--night); }
+.hero-button:hover { background: #ffcc9c; }
+.hero-button:focus-visible { outline-color: #fff8f0; }
+
+/* About and the coach profile are separate scroll targets. */
+.page-content { max-width: 76rem; margin-inline: auto; padding: clamp(2.15rem, 5vw, 4.9rem) var(--gutter) clamp(2.6rem, 6vw, 5.5rem); }
+.about-section { display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: clamp(1.25rem, 4vw, 4rem); }
+.content-section { margin-top: clamp(2.6rem, 6vw, 5.8rem); }
+.section-heading h2 { margin: .3rem 0 .65rem; font-size: clamp(1.78rem, 4.1vw, 3.8rem); font-weight: 850; letter-spacing: -.06em; line-height: 1.04; }
+.section-heading p:not(.eyebrow) { max-width: 55ch; color: var(--muted); }
+.activity-list, .social-links { margin: 0; padding: 0; list-style: none; }
+.activity-list { color: var(--ink); background: #f6e5d4; border: 1px solid #e6ceba; border-radius: .58rem; padding: .45rem .8rem; }
+.activity-list li { display: flex; align-items: baseline; gap: .62rem; padding: .55rem .2rem; font-weight: 750; }
+.activity-list li + li { border-top: 1px solid #e3ccba; }
+.activity-list span { color: #724521; font-size: .73rem; font-weight: 800; }
+.coach-card { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: clamp(.9rem, 3.2vw, 2rem); max-width: 50rem; margin-top: 1.1rem; border: 1px solid var(--line); border-radius: .68rem; background: var(--surface); padding: clamp(.9rem, 2.8vw, 2.1rem); }
+.coach-photo { width: clamp(5.5rem, 15vw, 10.25rem); height: auto; aspect-ratio: 1; object-fit: cover; border: 3px solid #e9c4a9; border-radius: 50%; }
+.coach-details h3 { font-size: clamp(1.37rem, 2.45vw, 2.05rem); line-height: 1.16; letter-spacing: -.045em; }
+.coach-title { margin: .17rem 0 .55rem; font-size: .9rem; color: #754820; font-weight: 750; }
+.coach-details > p:not(.coach-title) { color: var(--muted); }
+.social-links { display: flex; flex-wrap: wrap; gap: .32rem; margin: .78rem 0; }
+.social-links a { display: inline-block; padding: .24rem .52rem; border: 1px solid var(--line); border-radius: .35rem; font-size: .83rem; font-weight: 700; text-decoration: none; }
+.social-links a:hover { background: #f3e8f3; }
+.contact-button { color: #fff8f0; background: var(--night); }
+.contact-button:hover, .submit-button:hover { background: #442f55; }
+.profile-note { margin-top: .48rem; font-size: .8rem; }
+
+/* A dark gradient over the background image keeps the form area readable. */
+.join-panel {
+  display: grid;
+  grid-template-columns: .83fr 1.17fr;
+  align-items: center;
+  gap: clamp(1rem, 3.4vw, 2.9rem);
+  padding: clamp(1rem, 4vw, 3.4rem);
+  border-radius: .7rem;
+  background: linear-gradient(100deg, rgba(33, 22, 44, .87), rgba(33, 22, 44, .48)), #443044 url("kampusfit-join.jpg") center/cover;
+  color: #fff8f0;
+}
+.join-copy p:not(.eyebrow) { color: #fff1e7; }
+.membership-form { min-width: 0; padding: clamp(.75rem, 2.15vw, 1.55rem); border-radius: .57rem; background: var(--surface); color: var(--ink); }
+.membership-form h3 { font-size: clamp(1.13rem, 1.9vw, 1.52rem); font-weight: 800; line-height: 1.18; letter-spacing: -.037em; }
+.form-hint { margin-top: .34rem; color: var(--muted); font-size: .85rem; }
+.form-progress { margin: .85rem 0 1rem; padding: .66rem .72rem; border: 1px solid #e7d9e8; border-radius: .42rem; background: #f6eef7; }
+.progress-summary { display: flex; justify-content: space-between; align-items: baseline; gap: .27rem; font-size: .85rem; font-weight: 750; }
+#form-percent { color: #452a52; font-size: 1.19rem; line-height: 1.1; }
+.progress-track { height: .58rem; margin-top: .46rem; border-radius: 1rem; overflow: hidden; background: #e1d5e6; }
+.progress-fill { width: 0%; height: 100%; border-radius: inherit; background: #74477f; transition: width .23s ease; }
+#ready-message { color: #482c54; font-size: .85rem; font-weight: 750; }
+#ready-message:not(:empty) { margin-top: .4rem; }
+.form-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .64rem; }
+.field { display: grid; gap: .16rem; min-width: 0; }
+.field label { font-size: .89rem; font-weight: 750; }
+.field input, .field select { width: 100%; min-width: 0; min-height: 2.7rem; border: 1px solid #b6a7bc; border-radius: .35rem; padding: .45rem .5rem; background: #fff; font-size: 1rem; }
+.field input::placeholder { color: #655a6e; }
+.form-actions { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .9rem; }
+.submit-button { color: #fff8f0; background: var(--night); }
+.clear-button { background: transparent; border-color: #c5b7ca; }
+.clear-button:hover { background: #f4eaf5; }
+.form-status { color: #442750; font-size: .86rem; font-weight: 700; }
+.form-status:not(:empty) { margin-top: .5rem; }
+.site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem 1rem; padding: 1.2rem var(--gutter); border-top: 1px solid #e2d3e3; background: #f1e8f0; color: var(--muted); font-size: .86rem; }
+.site-footer strong, .site-footer a { color: var(--ink); }
+
+/* On tablets and phones the fixed rail gets narrower and the form stacks. */
+@media (max-width: 1050px) {
+  .join-panel { grid-template-columns: 1fr; }
+  .membership-form { width: 100%; max-width: 40rem; }
+}
+@media (max-width: 767px) {
+  :root { --rail-width: 4.6rem; }
+  .site-rail { align-items: stretch; gap: 1.25rem; padding: .9rem .35rem; }
+  .brand { align-self: center; }
+  .brand-text, .rail-label, .rail-note { display: none; }
+  .side-nav a { flex-direction: column; gap: .03rem; text-align: center; padding: .44rem .1rem; font-size: .78rem; }
+  .link-index { font-size: .61rem; }
+  .about-section, .form-fields { grid-template-columns: 1fr; }
+}
+@media (max-width: 490px) {
+  .coach-card { grid-template-columns: 1fr; }
+  .club-banner { min-height: 26rem; }
+  .join-panel { padding: .7rem; }
+  .join-copy { padding: .25rem .12rem .5rem; }
+  .field input, .field select { padding-inline: .35rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .progress-fill { transition: none; }
+}

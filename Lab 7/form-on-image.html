@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Form on Image | Lab 7.2</title>
+  <link rel="stylesheet" href="form-styles.css">
+</head>
+<body>
+  <main class="image-container">
+    <img class="background-image" src="background-image.jpg" alt="">
+
+    <section class="form-container" aria-labelledby="login-title">
+      <h1 id="login-title">Login</h1>
+      <p class="note">Practice form. Use sample details only.</p>
+
+      <form id="login-form" action="#" method="post">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="name@example.com" autocomplete="off" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter a sample password" autocomplete="new-password" required>
+
+        <button type="submit">Login</button>
+      </form>
+      <p id="form-status" role="status"></p>
+    </section>
+  </main>
+
+  <script>
+    // This is a local demo: validate the fields without sending them anywhere.
+    document.getElementById("login-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      this.reset();
+      document.getElementById("form-status").textContent = "Demo complete. No data was sent.";
+    });
+  </script>
+</body>
+</html>

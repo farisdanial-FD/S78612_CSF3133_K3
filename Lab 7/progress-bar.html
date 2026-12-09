@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Progress Bar | Lab 7.6</title>
+  <link rel="stylesheet" href="progress-bar.css">
+  <script src="progress-bar.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <p class="eyebrow">Lab 7.6</p>
+    <h1>Progress Bar Example</h1>
+    <p>Each click adds 10% until the task is complete.</p>
+
+    <p id="progress-value" role="status">0% complete</p>
+    <div class="progress-container" id="progress-track" role="progressbar" aria-label="Task progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="progress-bar" id="progress-bar"></div>
+    </div>
+
+    <div class="actions">
+      <button id="increase-progress" type="button">Increase Progress</button>
+      <button id="reset-progress" class="secondary" type="button">Reset</button>
+    </div>
+  </main>
+</body>
+</html>

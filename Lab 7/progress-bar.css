@@ -1,0 +1,34 @@
+* { box-sizing: border-box; }
+body { display: grid; place-items: center; min-height: 100vh; margin: 0; padding: 16px; background: #edf4ef; color: #1d392c; font: 1rem/1.5 Arial, sans-serif; }
+.container { width: min(100%, 500px); padding: clamp(20px, 5vw, 32px); border: 1px solid #d7e5da; border-radius: 14px; background: white; box-shadow: 0 10px 24px rgba(29, 57, 44, 0.09); }
+.eyebrow { color: #246647; font-size: 0.8rem; font-weight: bold; letter-spacing: 0.09em; text-transform: uppercase; }
+h1 { margin: 4px 0; font-size: clamp(1.45rem, 5vw, 2rem); line-height: 1.2; }
+p { margin: 0 0 12px; }
+#progress-value { margin: 20px 0 6px; font-weight: bold; }
+
+.progress-container {
+  height: 24px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  border-radius: 20px;
+  background-color: #dfe8e2;
+}
+
+.progress-bar {
+  width: 0%;
+  height: 100%;
+  border-radius: 20px;
+  background-color: #24784e;
+  transition: width 0.4s ease-in-out;
+}
+
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+button { min-height: 44px; padding: 10px 14px; border: 1px solid transparent; border-radius: 6px; background: #226d48; color: white; font: inherit; cursor: pointer; }
+button:hover { background-color: #164b31; }
+.secondary { border-color: #8eab9a; background-color: white; color: #1d5c3d; }
+.secondary:hover { background-color: #e8f2ec; }
+button:focus-visible { outline: 3px solid #2a7a52; outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .progress-bar { transition: none; }
+}
