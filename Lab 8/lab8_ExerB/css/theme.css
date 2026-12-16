@@ -1,0 +1,138 @@
+/* Brand variables: set them on :root and load this file after Bootstrap. */
+:root {
+  --brand: #6335b2;
+  --brand-dark: #211638;
+  --brand-amber: #f9c75f;
+  --brand-wash: #f2eef9;
+  --bs-primary: #6335b2;
+  --bs-primary-rgb: 99, 53, 178;
+  --bs-body-color: #2d2540;
+  --bs-body-font-family: "Inter", Arial, sans-serif;
+  --heading-font: "Space Grotesk", Arial, sans-serif;
+}
+
+/* Shared type and keyboard focus. Paragraphs use the requested 1.6 line height. */
+html { scroll-behavior: smooth; }
+body { background-color: #fcfaff; }
+p { line-height: 1.6; }
+h1, h2, h3, .navbar-brand { font-family: var(--heading-font); }
+header[id], main, main [id][tabindex] { scroll-margin-top: 5.2rem; }
+:focus-visible { outline: 3px solid #865ac7; outline-offset: 3px; }
+.skip-link { position: fixed; top: .5rem; left: .5rem; z-index: 1100; padding: .55rem .9rem; background: white; color: var(--brand-dark); }
+
+/* The expanded navbar and active link use the TechZone palette. */
+.tech-navbar {
+  --bs-navbar-color: #f0e9ff;
+  --bs-navbar-hover-color: #fff;
+  --bs-navbar-active-color: #fbd485;
+  --bs-navbar-brand-color: #fffafd;
+  --bs-navbar-brand-hover-color: #fff3dc;
+  padding-top: .68rem;
+  padding-bottom: .68rem;
+  background-color: #34215a;
+}
+.tech-navbar .navbar-brand { display: flex; align-items: center; gap: .62rem; margin-right: .45rem; text-align: center; font-size: 1.4rem; font-weight: 700; line-height: 1; }
+.brand-logo { width: 2.5rem; height: 2.5rem; flex: none; }
+.navbar-brand small { display: block; margin-top: .29rem; color: #e4d7f8; font-family: var(--bs-body-font-family); font-size: .53rem; font-weight: 700; letter-spacing: .11em; }
+.tech-navbar .nav-link { border-bottom: 2px solid transparent; font-size: .93rem; font-weight: 650; }
+.tech-navbar .nav-link.active { border-color: var(--brand-amber); }
+.tech-navbar .navbar-toggler { padding: .3rem .46rem; }
+.tech-navbar .navbar-toggler-icon { width: 1.3rem; height: 1.3rem; }
+.tech-navbar :focus-visible { outline-color: var(--brand-amber); }
+.cart-trigger { display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap; }
+.cart-badge { color: #fff; background: #3b245f; }
+
+/* Bootstrap buttons use their own tokens in addition to the global primary color. */
+.btn-primary {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: #6335b2;
+  --bs-btn-border-color: #6335b2;
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: #4f2696;
+  --bs-btn-hover-border-color: #4f2696;
+  --bs-btn-active-color: #fff;
+  --bs-btn-active-bg: #44207e;
+  --bs-btn-active-border-color: #44207e;
+  --bs-btn-focus-shadow-rgb: 115, 77, 172;
+  font-weight: 700;
+}
+.btn-amber {
+  --bs-btn-color: #271b3e;
+  --bs-btn-bg: #f9c75f;
+  --bs-btn-border-color: #f9c75f;
+  --bs-btn-hover-color: #271b3e;
+  --bs-btn-hover-bg: #ffdb8b;
+  --bs-btn-hover-border-color: #ffdb8b;
+  --bs-btn-active-color: #271b3e;
+  --bs-btn-active-bg: #edb64e;
+  --bs-btn-active-border-color: #edb64e;
+  --bs-btn-focus-shadow-rgb: 249, 199, 95;
+  font-weight: 750;
+}
+
+/* A cover gradient provides a legible background for the white header copy. */
+.tech-hero { padding: 4.8rem 0; background-color: var(--brand-dark); background-image: radial-gradient(ellipse at 83% 15%, #5b3190, #211638 65%); background-size: cover; color: #fffaff; }
+.eyebrow { margin-bottom: .55rem; color: #684999; font-size: .72rem; font-weight: 750; letter-spacing: .14em; }
+.hero-eyebrow { color: #ffdc96; }
+.tech-hero h1 { margin-bottom: .72rem; font-size: 4.2rem; font-weight: 700; line-height: .98; letter-spacing: -.058em; }
+.tech-hero h1 span { color: #ffcd70; }
+.hero-lead { max-width: 31rem; margin-bottom: 1.3rem; color: #f3e7ff; font-size: 1.08rem; }
+.tech-hero .btn-lg { font-size: 1rem; padding: .7rem 1.12rem; }
+.desk-photo { position: relative; overflow: hidden; border: 1px solid #a386c3; border-radius: .7rem; background: #32234f; box-shadow: 0 12px 32px rgba(14, 7, 25, .3); }
+.desk-photo img { display: block; }
+.desk-photo figcaption { position: absolute; left: .65rem; bottom: .62rem; padding: .35rem .51rem; border-radius: .27rem; background: rgba(27, 15, 45, .88); color: #fff1d3; font-size: .63rem; font-weight: 750; letter-spacing: .13em; }
+
+/* Card images have equal heights; the corrected :hover selector lifts them. */
+.section-space { padding: 4.15rem 0; }
+.section-heading { margin-bottom: 1.65rem; }
+.section-space h2 { margin-bottom: .55rem; color: var(--brand-dark); font-size: 2.65rem; font-weight: 700; line-height: 1.04; letter-spacing: -.049em; }
+.section-description { max-width: 38rem; color: #5b506b; }
+.product-card { --bs-card-border-color: #ded4e8; --bs-card-border-radius: .75rem; overflow: hidden; box-shadow: 0 5px 17px rgba(47, 21, 70, .07); transition: transform .2s ease, box-shadow .2s ease; }
+.product-card:hover, .product-card:focus-within { transform: translateY(-4px); box-shadow: 0 10px 25px rgba(47, 21, 70, .15); }
+.product-card .card-img-top { display: block; width: 100%; height: 12.7rem; object-fit: cover; }
+.product-card .card-body { padding: 1.08rem; }
+.product-tag { display: inline-block; border-radius: .24rem; padding: .24rem .43rem; background: #f0e8fb; color: #593589; font-size: .64rem; font-weight: 750; letter-spacing: .085em; }
+.product-card .card-title { margin: .47rem 0 .27rem; font-size: 1.32rem; font-weight: 700; }
+.product-card .card-text { margin-bottom: .65rem; color: #594f65; font-size: .93rem; }
+.product-price { margin-bottom: .85rem; color: #5c2da5; font-weight: 750; }
+.add-to-cart { display: flex; justify-content: space-between; align-items: center; gap: .45rem; }
+
+/* The contact form and cart components keep the same typography and colors. */
+.support-section { background: var(--brand-wash); }
+.contact-form { padding: 1.45rem; border: 1px solid #ddd1ec; border-radius: .75rem; background: #fff; }
+.contact-form .form-label { font-weight: 650; }
+.contact-form .form-control:focus { border-color: #9269c8; box-shadow: 0 0 0 .2rem rgba(99, 53, 178, .18); }
+#cart-modal .modal-header { background: #f4edff; }
+.cart-line { display: flex; align-items: center; justify-content: space-between; gap: .65rem; padding-left: 0; padding-right: 0; }
+.cart-quantity { display: block; color: #60536f; font-size: .83rem; }
+.cart-subtotal { color: #452577; font-weight: 750; white-space: nowrap; }
+.cart-total { display: flex; justify-content: space-between; gap: .5rem; margin-top: 1rem; padding-top: .85rem; border-top: 1px solid #ddd2e9; color: var(--brand-dark); }
+.toast-container { max-width: 100%; }
+#cart-toast { --bs-toast-bg: #fffaff; --bs-toast-header-bg: #f2e7ff; --bs-toast-header-color: #402266; }
+
+/* Footer and responsive adjustments. */
+.tech-footer { padding: 1.5rem 0; color: #e7daef; background: var(--brand-dark); }
+.footer-layout { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .75rem 1.3rem; font-size: .83rem; }
+.tech-footer strong { color: #fff4e8; font: 700 1.23rem/1.15 var(--heading-font); }
+.tech-footer a { color: #fff0d3; text-underline-offset: .19em; }
+@media (max-width: 991.98px) {
+  .tech-navbar .navbar-collapse { padding-bottom: .38rem; }
+  .tech-navbar .nav-link { border-bottom: 0; }
+  .tech-hero { padding: 3.2rem 0; }
+  .tech-hero h1 { font-size: 3.25rem; }
+  .desk-photo { max-width: 38rem; }
+}
+@media (max-width: 575.98px) {
+  .section-space { padding: 2.75rem 0; }
+  .section-space h2 { font-size: 2.1rem; }
+  .tech-hero h1 { font-size: 2.7rem; }
+  .tech-hero { padding: 2.65rem 0; }
+  .tech-navbar .navbar-brand { font-size: 1.18rem; gap: .42rem; }
+  .navbar-brand small { font-size: .48rem; }
+  .brand-logo { width: 2.05rem; height: 2.05rem; }
+  .contact-form { padding: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .product-card { transition: none; }
+}

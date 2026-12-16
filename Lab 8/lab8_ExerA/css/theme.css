@@ -1,0 +1,147 @@
+/* Pantai Permai's theme tokens are loaded after Bootstrap. */
+:root {
+  --brand: #0e7490;
+  --brand-dark: #0b3c49;
+  --brand-sand: #f9f3e7;
+  --brand-accent: #f2bd60;
+  --brand-line: #ded8ca;
+  --bs-primary: #0e7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #263b40;
+  --bs-body-font-family: "Manrope", Arial, sans-serif;
+  --heading-font: "Fraunces", Georgia, serif;
+}
+
+html { scroll-behavior: smooth; }
+body { background-color: #fffefa; }
+main, main [id][tabindex] { scroll-margin-top: 5.25rem; }
+h1, h2, h3, h4, .navbar-brand { font-family: var(--heading-font); }
+img { max-width: 100%; }
+.skip-link { position: fixed; top: .5rem; left: .5rem; z-index: 1100; padding: .55rem .9rem; background: white; color: var(--brand-dark); }
+:focus-visible { outline: 3px solid #13839f; outline-offset: 3px; }
+
+/* The navigation and amber button are shared across the resort sections. */
+.permai-navbar {
+  --bs-navbar-color: #e1f0ef;
+  --bs-navbar-hover-color: #fff;
+  --bs-navbar-active-color: #ffcc76;
+  --bs-navbar-brand-color: #fffefa;
+  --bs-navbar-brand-hover-color: #fff3da;
+  padding-top: .7rem;
+  padding-bottom: .7rem;
+  background-color: var(--brand-dark);
+}
+.navbar-brand { display: flex; align-items: center; gap: .65rem; font-weight: 700; font-size: 1.34rem; line-height: 1.04; }
+.brand-logo { width: 2.65rem; height: 2.65rem; flex: none; }
+.navbar-brand small { display: block; margin-top: .28rem; color: #cee4e7; font-family: var(--bs-body-font-family); font-size: .54rem; font-weight: 800; letter-spacing: .15em; }
+.permai-navbar .nav-link { border-bottom: 2px solid transparent; font-size: .9rem; font-weight: 700; }
+.permai-navbar .nav-link.active { border-color: var(--brand-accent); }
+.permai-navbar a:focus-visible, .permai-navbar button:focus-visible { outline-color: var(--brand-accent); }
+.btn-sand {
+  --bs-btn-color: #15343d;
+  --bs-btn-bg: #f2bd60;
+  --bs-btn-border-color: #f2bd60;
+  --bs-btn-hover-color: #15343d;
+  --bs-btn-hover-bg: #f7d086;
+  --bs-btn-hover-border-color: #f7d086;
+  --bs-btn-active-color: #15343d;
+  --bs-btn-active-bg: #e9ae4a;
+  --bs-btn-active-border-color: #e9ae4a;
+  --bs-btn-focus-shadow-rgb: 242, 189, 96;
+  font-weight: 800;
+}
+
+/* Cover backgrounds keep the hero images edge to edge. */
+.resort-hero {
+  display: grid;
+  place-items: center;
+  min-height: 35rem;
+  padding: 3.75rem 4rem 5rem;
+  background-color: #185161;
+  background-position: center;
+  background-size: cover;
+  color: #fffefa;
+  text-align: center;
+}
+.hero-coast { background-image: linear-gradient(180deg, rgba(6, 31, 38, .47), rgba(5, 30, 38, .82)), url("../assets/permai-sunrise.jpg"); }
+.hero-pool { background-image: linear-gradient(180deg, rgba(6, 31, 38, .50), rgba(5, 30, 38, .84)), url("../assets/permai-pool.jpg"); }
+.hero-breakfast { background-image: linear-gradient(180deg, rgba(6, 31, 38, .48), rgba(5, 30, 38, .85)), url("../assets/permai-table.jpg"); }
+.hero-copy { width: 100%; max-width: 55rem; }
+.eyebrow { margin-bottom: .55rem; color: #316071; font-size: .72rem; font-weight: 800; letter-spacing: .15em; }
+.hero-copy .eyebrow { color: #ffda93; text-shadow: 0 1px 7px #173236; }
+.hero-copy .display-3 { margin: .5rem 0 .75rem; font-weight: 600; letter-spacing: -.037em; line-height: 1.02; text-shadow: 0 2px 16px rgba(4, 26, 28, .6); }
+.hero-lead { max-width: 37rem; margin: 0 auto 1.5rem; color: #fff7e9; font-size: 1.12rem; font-weight: 600; }
+.hero-copy .btn-lg, .booking-form .btn-lg { font-size: 1rem; padding: .7rem 1.15rem; }
+.resort-hero :focus-visible { outline-color: #ffdda4; }
+#permai-carousel .carousel-control-prev, #permai-carousel .carousel-control-next { width: 11%; max-width: 5rem; opacity: .93; }
+#permai-carousel .carousel-control-prev-icon, #permai-carousel .carousel-control-next-icon { width: 2.25rem; height: 2.25rem; border-radius: 50%; background-color: rgba(6, 38, 45, .75); background-size: 55%; }
+#permai-carousel .carousel-indicators { margin-bottom: 1.1rem; }
+#permai-carousel .carousel-indicators [data-bs-target] { width: 1.75rem; height: .2rem; border-radius: .24rem; }
+.carousel-pause { position: absolute; right: .9rem; bottom: .8rem; z-index: 3; color: #fffefa; border: 1px solid rgba(255, 255, 255, .58); background: rgba(8, 43, 52, .83); font-size: .82rem; font-weight: 750; }
+.carousel-pause:hover, .carousel-pause:focus-visible { background: #225462; color: white; border-color: #fffefa; }
+
+/* About and room sections use Bootstrap columns; these rules set their appearance. */
+.section-space { padding: 4.25rem 0; }
+.section-heading { margin-bottom: 2rem; }
+.section-title { margin-bottom: .75rem; color: var(--brand-dark); font-size: 2.48rem; font-weight: 600; letter-spacing: -.037em; line-height: 1.08; }
+.section-description { color: #466068; line-height: 1.65; }
+.section-heading .section-description { max-width: 39rem; margin: 0 auto; }
+.about-photo { overflow: hidden; border-radius: .7rem; border: 1px solid #d4ddd6; background: #edf4ee; }
+.about-photo img { display: block; }
+.about-photo figcaption { padding: .65rem .9rem; color: #426069; font-size: .66rem; font-weight: 800; letter-spacing: .12em; }
+.resort-note { display: inline-flex; align-items: center; gap: .75rem; margin-top: .55rem; padding: .7rem .9rem; border: 1px solid #cfe1de; border-radius: .55rem; background: #edf5f0; color: var(--brand-dark); }
+.resort-note span { display: block; font-size: .85rem; color: #3a5f60; }
+.rooms-section { background: var(--brand-sand); }
+.room-card { --bs-card-border-color: #d8d3c5; --bs-card-bg: #fffefa; --bs-card-border-radius: .7rem; overflow: hidden; box-shadow: 0 5px 13px rgba(38, 56, 54, .06); }
+.featured-room { --bs-card-border-color: #54929b; }
+.room-card .card-img-top { display: block; width: 100%; height: 12rem; object-fit: cover; }
+.room-card .card-body { padding: 1rem 1.1rem; }
+.room-card .card-title { margin: .55rem 0 .4rem; color: var(--brand-dark); font-size: 1.35rem; font-weight: 600; }
+.room-card .card-text { color: #435b62; font-size: .95rem; }
+.room-badge { color: #234c4a; background: #e2efea; }
+.popular-badge { color: #5c3c0f; background: #fce3ad; }
+.room-card .card-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .4rem; padding: .7rem 1.1rem; background: #f6f8f4; border-top: 1px solid #e3e5db; }
+.room-price { color: var(--brand-dark); }
+.room-price span { color: #516268; font-size: .78rem; }
+.faq-block { margin-top: 2.55rem; }
+.faq-block h3 { color: var(--brand-dark); margin-bottom: .9rem; font-size: 1.48rem; }
+.faq-block .accordion { --bs-accordion-border-color: #dfd9cb; --bs-accordion-bg: #fffefa; --bs-accordion-active-bg: #e5f2ee; --bs-accordion-active-color: #163e43; --bs-accordion-btn-focus-box-shadow: 0 0 0 .18rem rgba(14, 116, 144, .25); }
+.faq-block .accordion-button { font-family: var(--bs-body-font-family); font-size: .97rem; font-weight: 750; }
+
+/* The form styles complement Bootstrap's native validation feedback. */
+.booking-form { max-width: 49rem; margin: 0 auto; padding: 1.65rem; border: 1px solid var(--brand-line); border-radius: .8rem; background: #fff; box-shadow: 0 7px 22px rgba(35, 57, 57, .055); }
+.booking-form .form-label { font-weight: 750; }
+.booking-form .form-select, .booking-form .form-control { min-width: 0; }
+.booking-form input[type="date"] { width: 100%; }
+.booking-form .form-check-input:checked { background-color: var(--brand); border-color: var(--brand); }
+.booking-form .form-control:focus, .booking-form .form-select:focus { border-color: #579ea9; box-shadow: 0 0 0 .2rem rgba(14, 116, 144, .2); }
+.booking-form .form-text { color: #516268; }
+.offer-card .modal-header { background: var(--brand-sand); }
+.offer-title { margin-bottom: .4rem; color: var(--brand-dark); font: 600 1.7rem/1.15 var(--heading-font); }
+
+/* The footer repeats the resort palette and groups visitor information. */
+.permai-footer { padding: 2.75rem 0 1.1rem; background: var(--brand-dark); color: #e0eeeb; }
+.footer-brand { margin-bottom: .75rem; color: #fffaf1; font-weight: 600; font-size: 1.55rem; }
+.footer-label { color: #ffda93; font-size: .71rem; font-family: var(--bs-body-font-family); font-weight: 800; text-transform: uppercase; letter-spacing: .115em; }
+.permai-footer li { margin-bottom: .24rem; }
+.permai-footer a { color: #f2f8f2; text-underline-offset: .19em; }
+.footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem 1rem; margin-top: 1.8rem; padding-top: .85rem; border-top: 1px solid #477580; color: #c8e0df; font-size: .78rem; }
+
+/* Keep the carousel controls and booking fields comfortable on smaller screens. */
+@media (max-width: 991.98px) {
+  .permai-navbar .navbar-collapse { padding-bottom: .55rem; }
+  .permai-navbar .nav-link { border-bottom: 0; }
+  .resort-hero { min-height: 31rem; }
+}
+@media (max-width: 767.98px) {
+  .section-space { padding: 3rem 0; }
+  .section-title { font-size: 2rem; }
+  .resort-hero { min-height: 30rem; padding: 3rem 2.45rem 4.5rem; }
+  .hero-lead { font-size: 1rem; }
+  .booking-form { padding: 1rem; }
+  .room-card .card-img-top { height: 12.5rem; }
+  #permai-carousel .carousel-control-prev-icon, #permai-carousel .carousel-control-next-icon { width: 1.72rem; height: 1.72rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

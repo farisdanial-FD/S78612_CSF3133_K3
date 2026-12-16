@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap typography | Bootstrap Lab 8</title>
+  <link rel="stylesheet" href="vendor/lab8-bootstrap.min.css">
+  <link rel="stylesheet" href="css/lab8-manual.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable skip-link" href="#content">Skip to content</a>
+  <nav class="manual-nav" aria-label="Main navigation">
+    <div class="container d-flex align-items-center justify-content-between flex-wrap gap-2 py-3">
+      <a class="manual-brand" href="lab8-manual.html"><span class="manual-mark" aria-hidden="true">8</span> Lab 8 · Bootstrap</a>
+      <a class="manual-back" href="lab8-manual.html#examples">All examples</a>
+    </div>
+  </nav>
+  <main id="content" tabindex="-1">
+    <header class="manual-hero">
+      <div class="container py-5">
+        <p class="manual-kicker">LAB MODULE 8 · 8.5</p>
+        <h1 class="display-4 fw-bold">Bootstrap typography</h1>
+        <p class="manual-lead mb-0">Compare the headings and text utilities from the manual using visible examples.</p>
+      </div>
+    </header>
+    <div class="container py-4 py-md-5">
+      <div class="row g-4 row-cols-1 row-cols-lg-2">
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.5.1 · Headings</h2>
+          <!-- Classes change visual size without changing a paragraph into a heading. -->
+          <p class="h1">Heading 1</p><p class="h2">Heading 2</p><p class="h3">Heading 3</p>
+          <p class="h4">Heading 4</p><p class="h5">Heading 5</p><p class="h6 mb-0">Heading 6</p>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.5.2 · Display headings</h2>
+          <p class="display-1">Display 1</p><p class="display-2">Display 2</p><p class="display-3">Display 3</p>
+          <p class="display-4">Display 4</p><p class="display-5">Display 5</p><p class="display-6 mb-0">Display 6</p>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.5.3 · Inline text and alignment</h2>
+          <p><strong>Bold</strong>, <em>italic</em>, <small>small</small>, <u>underlined</u>, <s>struck through</s>, and <code>monospace</code>.</p>
+          <p class="text-start border-bottom">Start aligned</p>
+          <p class="text-center border-bottom">Centered</p>
+          <p class="text-end mb-0">End aligned</p>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.5.4 · Color and background</h2>
+          <p class="text-primary">Primary text</p><p class="text-success">Success text</p><p class="text-danger">Danger text</p>
+          <p class="bg-warning text-dark p-2 rounded mb-0">Dark text on a warning background</p>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.5.5 · Wrapping and overflow</h2>
+          <p class="mb-1"><code>text-nowrap</code> keeps this on one line.</p>
+          <div class="wrap-sample text-nowrap overflow-hidden">This line is clipped at the edge of the box.</div>
+          <p class="mb-1 mt-3"><code>text-truncate</code> adds an ellipsis.</p>
+          <div class="wrap-sample text-truncate">This long label is shortened so it fits the box.</div>
+          <p class="mb-1 mt-3"><code>text-break</code> breaks a long word.</p>
+          <div class="wrap-sample text-break">ThisIsAReallyLongWordThatWillBreakOntoANewLine</div>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.5.6 · Font size</h2>
+          <p class="fs-1">Large text</p><p class="fs-3">Medium text</p><p class="fs-6 mb-0">Small text</p>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.5.7 · Font weight and style</h2>
+          <p class="fw-bold">Bold text</p><p class="fw-normal fst-normal">Normal text</p><p class="fw-light fst-italic mb-0">Light and italic text</p>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.5.8 · Line height</h2>
+          <p class="lh-1 line-sample">Compact lines.<br>Compact lines.</p>
+          <p class="lh-sm line-sample">Short lines.<br>Short lines.</p>
+          <p class="lh-base line-sample">Default lines.<br>Default lines.</p>
+          <p class="lh-lg line-sample mb-0">Spaced lines.<br>Spaced lines.</p>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.5.9 · Lists</h2>
+          <p class="mb-1"><code>list-unstyled</code></p>
+          <ul class="list-unstyled"><li>First item</li><li>Second item</li></ul>
+          <p class="mb-1"><code>list-inline</code> and <code>list-inline-item</code></p>
+          <ul class="list-inline mb-0"><li class="list-inline-item">First item</li><li class="list-inline-item">Second item</li><li class="list-inline-item">Third item</li></ul>
+        </section></div>
+      </div>
+    </div>
+  </main>
+  <footer class="manual-footer">
+    <div class="container d-flex justify-content-between flex-wrap gap-2 py-3">
+      <span>Lab 8 · Bootstrap 5.3.3</span>
+      <a href="lab8-manual.html#examples">Back to examples</a>
+    </div>
+  </footer>
+  <script src="vendor/lab8-bootstrap.bundle.min.js"></script>
+  <script src="js/lab8-manual.js"></script>
+</body>
+</html>

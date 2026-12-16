@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Try the FutureTech Solutions enquiry form. The demo validates fields locally and does not send or store your details.">
+  <title>Contact — FutureTech Solutions</title>
+  <link rel="icon" href="assets/futuretech-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/futuretech-zephyr.min.css">
+  <link rel="stylesheet" href="css/futuretech-theme.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable skip-link" href="#main-content">Skip to content</a>
+  <!-- The same Bootstrap navbar appears on all four pages. -->
+  <nav class="navbar navbar-expand-lg sticky-top ft-navbar" data-bs-theme="dark" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="futuretech-home.html">
+        <img src="assets/futuretech-mark.svg" width="40" height="40" alt="">
+        <span>FutureTech<small>SOLUTIONS</small></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#ft-navigation" aria-controls="ft-navigation" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="ft-navigation">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link" href="futuretech-home.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="futuretech-about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="futuretech-services.html">Services</a></li>
+            <li class="nav-item"><a class="nav-link active" href="futuretech-contact.html" aria-current="page">Contact</a></li>
+        </ul>
+        <a class="btn btn-signal ms-lg-3 mt-2 mt-lg-0" href="futuretech-contact.html#enquiry">Start an enquiry <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content" tabindex="-1">
+    <header class="inner-hero">
+      <div class="container">
+        <p class="ft-kicker">03 / CONTACT US</p>
+        <h1>Tell us what you need.</h1>
+        <p class="section-lead mb-0">Describe the problem you want to solve. Choose a service or select “Not sure yet”.</p>
+      </div>
+    </header>
+
+    <!-- The form demonstrates responsive columns, Bootstrap feedback and a local success alert. -->
+    <section class="ft-section" id="enquiry" aria-labelledby="contact-form-title">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-4">
+            <h2 class="section-title" id="contact-form-title">Project enquiry</h2>
+            <p class="section-lead">Use sample details. This is a fictional consultancy and the form doesn’t send anything.</p>
+            <div class="contact-note"><strong>FutureTech Solutions</strong><span>Kuala Terengganu, Malaysia</span></div>
+          </div>
+          <div class="col-lg-8">
+            <form id="ft-contact-form" class="contact-card" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="ft-name">Name</label>
+                  <input class="form-control" id="ft-name" type="text" autocomplete="name" maxlength="80" aria-describedby="ft-name-error" required>
+                  <div class="invalid-feedback" id="ft-name-error">Enter your name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="ft-email">Email</label>
+                  <input class="form-control" id="ft-email" type="email" autocomplete="email" placeholder="name@example.com" aria-describedby="ft-email-error" required>
+                  <div class="invalid-feedback" id="ft-email-error">Enter a valid email address.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="ft-company">Company <span class="text-body-secondary">(optional)</span></label>
+                  <input class="form-control" id="ft-company" type="text" autocomplete="organization" maxlength="100">
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="ft-service">Service</label>
+                  <select class="form-select" id="ft-service" aria-describedby="ft-service-error" required>
+                    <option value="">Choose a service…</option>
+                    <option value="strategy">IT Strategy and Planning</option>
+                    <option value="cloud">Cloud Solutions</option>
+                    <option value="security">Cybersecurity Consulting</option>
+                    <option value="development">Software Development</option>
+                    <option value="unsure">Not sure yet</option>
+                  </select>
+                  <div class="invalid-feedback" id="ft-service-error">Choose a service or “Not sure yet”.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="ft-message">What would you like to improve?</label>
+                  <textarea class="form-control" id="ft-message" rows="4" maxlength="500" aria-describedby="ft-message-error" required></textarea>
+                  <div class="invalid-feedback" id="ft-message-error">Enter a short message.</div>
+                </div>
+                <div class="col-12"><button class="btn btn-forest" type="submit">Send demo enquiry <span aria-hidden="true">↗</span></button></div>
+              </div>
+              <p class="alert alert-success mt-3 mb-0" id="ft-success" role="status" hidden></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ft-footer">
+    <div class="container">
+      <div class="row gy-3 align-items-start">
+        <div class="col-md-6">
+          <p class="footer-name mb-1">FutureTech Solutions</p>
+          <p class="mb-0">IT consulting for growing businesses · Kuala Terengganu, Malaysia</p>
+        </div>
+        <div class="col-md-6">
+          <ul class="footer-nav list-unstyled mb-0" aria-label="Quick links">
+          <li><a href="futuretech-home.html">Home</a></li>
+          <li><a href="futuretech-about.html">About</a></li>
+          <li><a href="futuretech-services.html">Services</a></li>
+          <li><a href="futuretech-contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-base"><span>&copy; <span data-year>2026</span> FutureTech Solutions</span><span>Fictional business · Lab 8.8</span></div>
+    </div>
+  </footer>
+  <script src="vendor/futuretech-bootstrap.bundle.min.js"></script>
+  <script src="js/futuretech.js"></script>
+</body>
+</html>

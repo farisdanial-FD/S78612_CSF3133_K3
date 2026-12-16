@@ -1,0 +1,38 @@
+/* Shared shell only: the examples still use Bootstrap for layout and components. */
+:root {
+  --manual-ink: #192a40;
+  --manual-muted: #4b5e72;
+  --manual-paper: #f4f6fa;
+  --manual-line: #d2dce8;
+  --manual-accent: #ffdb8e;
+}
+body { background: var(--manual-paper); color: var(--manual-ink); }
+main, section[id], div[id="examples"] { scroll-margin-top: 5rem; }
+.skip-link { z-index: 1100; position: fixed; top: .5rem; left: .5rem; padding: .5rem .85rem; background: white; }
+.manual-nav, .manual-footer { background: #182a40; color: #ecf2ff; }
+.manual-nav a, .manual-footer a { color: inherit; }
+.manual-brand { display: inline-flex; align-items: center; gap: .6rem; font-weight: 750; text-decoration: none; }
+.manual-mark { display: grid; place-items: center; width: 1.85rem; height: 1.85rem; border-radius: .4rem; background: var(--manual-accent); color: var(--manual-ink); }
+.manual-back { font-size: .88rem; text-underline-offset: .18em; }
+.manual-hero { color: white; background: linear-gradient(105deg, #1d3658, #284c77); }
+.manual-hero h1 { letter-spacing: -.045em; }
+.manual-hero .manual-kicker { color: var(--manual-accent); }
+.manual-kicker { margin-bottom: .5rem; font-size: .75rem; font-weight: 750; letter-spacing: .12em; color: #435a76; }
+.manual-lead { max-width: 40rem; color: #ebf2ff; }
+.example-panel { min-width: 0; padding: 1.25rem; border: 1px solid var(--manual-line); border-radius: .68rem; background: white; }
+.grid-cell { padding: .75rem; border-radius: .4rem; background: #dce8ff; color: #23436a; font-weight: 650; }
+.grid-cell-alt { background: #e0f0e6; color: #214c3a; }
+.code-sample { max-width: 100%; overflow-x: auto; padding: .9rem; border-radius: .4rem; background: #edf2f9; color: #254062; }
+.example-link { display: flex; flex-direction: column; align-items: flex-start; gap: .3rem; padding: 1rem; border: 1px solid var(--manual-line); border-radius: .68rem; background: white; text-decoration: none; color: var(--manual-ink); }
+.example-link:hover { border-color: #7092b8; background: #f9fcff; color: #254f81; }
+.example-link span { padding: .18rem .45rem; border-radius: .27rem; background: #e5edf8; color: #284a70; font-size: .76rem; font-weight: 700; }
+.example-link small, .manual-footer { font-size: .87rem; }
+.example-link small { color: var(--manual-muted); }
+.wrap-sample { max-width: 12.5rem; padding: .4rem; background: #edf2f9; border-radius: .3rem; }
+.line-sample { padding-left: .5rem; border-left: 3px solid #b6c5dc; }
+
+@media (max-width: 575.98px) {
+  .example-panel { padding: 1rem; }
+  .display-1 { font-size: 3.4rem; }
+  .display-2 { font-size: 3rem; }
+}

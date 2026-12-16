@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap forms | Bootstrap Lab 8</title>
+  <link rel="stylesheet" href="vendor/lab8-bootstrap.min.css">
+  <link rel="stylesheet" href="css/lab8-manual.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable skip-link" href="#content">Skip to content</a>
+  <nav class="manual-nav" aria-label="Main navigation">
+    <div class="container d-flex align-items-center justify-content-between flex-wrap gap-2 py-3">
+      <a class="manual-brand" href="lab8-manual.html"><span class="manual-mark" aria-hidden="true">8</span> Lab 8 · Bootstrap</a>
+      <a class="manual-back" href="lab8-manual.html#examples">All examples</a>
+    </div>
+  </nav>
+  <main id="content" tabindex="-1">
+    <header class="manual-hero">
+      <div class="container py-5">
+        <p class="manual-kicker">LAB MODULE 8 · 8.6</p>
+        <h1 class="display-4 fw-bold">Bootstrap forms</h1>
+        <p class="manual-lead mb-0">Try the different layouts and controls. Use sample values only; the demo does not send or store form data.</p>
+      </div>
+    </header>
+    <div class="container py-4 py-md-5">
+      <div class="row g-4 row-cols-1 row-cols-lg-2">
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.6.1 · Basic form structure</h2>
+          <form id="basic-form" data-demo-form novalidate>
+            <div class="mb-3"><label class="form-label" for="basic-email">Email address</label><input class="form-control" id="basic-email" type="email" placeholder="name@example.com" required><div class="invalid-feedback">Enter a valid email.</div></div>
+            <div class="mb-3"><label class="form-label" for="basic-password">Sample password</label><input class="form-control" id="basic-password" type="password" autocomplete="new-password" required><div class="invalid-feedback">Enter a sample password.</div></div>
+            <button class="btn btn-primary" type="submit">Submit</button>
+            <p class="alert alert-success mt-3 mb-0" role="status" data-demo-result hidden></p>
+          </form>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.6.2 · Vertical and horizontal layouts</h2>
+          <p class="small text-body-secondary">Vertical: the label sits above the field.</p>
+          <div class="mb-3"><label class="form-label" for="vertical-name">Name</label><input class="form-control" id="vertical-name" type="text"></div>
+          <p class="small text-body-secondary">Horizontal: the label and field share a row from <code>sm</code> up.</p>
+          <div class="row mb-2 g-2"><label class="col-sm-3 col-form-label" for="horizontal-email">Email</label><div class="col-sm-9"><input class="form-control" id="horizontal-email" type="email" placeholder="name@example.com"></div></div>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.6.3 · Inline forms</h2>
+          <form class="d-flex flex-column flex-sm-row gap-2 align-items-sm-start" data-demo-form novalidate>
+            <div class="flex-grow-1"><label class="visually-hidden" for="inline-email">Email</label><input class="form-control" id="inline-email" type="email" placeholder="name@example.com" required><div class="invalid-feedback">Enter a valid email.</div></div>
+            <button class="btn btn-outline-primary" type="submit">Subscribe</button>
+          </form>
+          <p class="alert alert-success mt-3 mb-0" role="status" data-inline-result hidden></p>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.6.4 · Form controls</h2>
+          <div class="row g-3">
+            <div class="col-sm-6"><label class="form-label" for="control-name">Text</label><input class="form-control" id="control-name" type="text"></div>
+            <div class="col-sm-6"><label class="form-label" for="control-number">Number</label><input class="form-control" id="control-number" type="number" min="0" max="10"></div>
+            <div class="col-12"><label class="form-label" for="control-file">File (not uploaded)</label><input class="form-control" id="control-file" type="file"></div>
+            <div class="col-12"><label class="form-label" for="control-notes">Textarea</label><textarea class="form-control" id="control-notes" rows="2"></textarea></div>
+          </div>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.6.5 · Select menus</h2>
+          <label class="form-label" for="sample-select">Choose a workshop</label>
+          <select class="form-select" id="sample-select"><option>Bootstrap grid</option><option>Bootstrap forms</option><option>Bootstrap themes</option></select>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.6.6 · Validation states</h2>
+          <div class="mb-3"><label class="form-label" for="valid-demo">Valid example</label><input class="form-control is-valid" id="valid-demo" type="text" value="Correct input" aria-describedby="valid-demo-feedback" readonly><div class="valid-feedback" id="valid-demo-feedback">Looks good!</div></div>
+          <div><label class="form-label" for="invalid-demo">Invalid example</label><input class="form-control is-invalid" id="invalid-demo" type="text" value="Too short" aria-describedby="invalid-demo-feedback" aria-invalid="true" readonly><div class="invalid-feedback" id="invalid-demo-feedback">Please enter a longer value.</div></div>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.6.7 · Checkboxes and radios</h2>
+          <div class="form-check mb-3"><input class="form-check-input" type="checkbox" id="sample-check"><label class="form-check-label" for="sample-check">Send me a reminder</label></div>
+          <fieldset><legend class="col-form-label pt-0">Preferred session</legend>
+            <div class="form-check"><input class="form-check-input" type="radio" name="sample-session" id="sample-morning" value="morning" checked><label class="form-check-label" for="sample-morning">Morning</label></div>
+            <div class="form-check"><input class="form-check-input" type="radio" name="sample-session" id="sample-afternoon" value="afternoon"><label class="form-check-label" for="sample-afternoon">Afternoon</label></div>
+          </fieldset>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.6.8 · Input groups</h2>
+          <label class="form-label" for="sample-user">Username</label>
+          <div class="input-group"><span class="input-group-text" id="username-prefix">@</span><input class="form-control" id="sample-user" type="text" placeholder="Username" aria-describedby="username-prefix"></div>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.6.9 · Floating labels</h2>
+          <div class="form-floating"><input class="form-control" id="floating-email" type="email" placeholder="name@example.com"><label for="floating-email">Email address</label></div>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.6.10 · Disabled and readonly</h2>
+          <div class="mb-3"><label class="form-label" for="disabled-demo">Disabled (can't focus or edit)</label><input class="form-control" id="disabled-demo" type="text" value="Disabled input" disabled></div>
+          <div><label class="form-label" for="readonly-demo">Readonly (can focus and copy)</label><input class="form-control" id="readonly-demo" type="text" value="Readonly input" readonly></div>
+        </section></div>
+        <div class="col"><section class="example-panel h-100">
+          <h2 class="h5">8.6.11 · Complete example form</h2>
+          <form id="complete-form" data-demo-form novalidate>
+            <div class="mb-3"><label class="form-label" for="complete-email">Email address</label><input class="form-control" id="complete-email" type="email" placeholder="name@example.com" required><div class="invalid-feedback">Enter a valid email.</div></div>
+            <div class="mb-3"><label class="form-label" for="complete-password">Sample password</label><input class="form-control" id="complete-password" type="password" autocomplete="new-password" minlength="6" required><div class="invalid-feedback">Use at least six characters.</div></div>
+            <div class="form-check mb-3"><input class="form-check-input" id="complete-remember" type="checkbox"><label class="form-check-label" for="complete-remember">Remember me (demo only)</label></div>
+            <button class="btn btn-primary" type="submit">Submit</button>
+            <p class="alert alert-success mt-3 mb-0" role="status" data-demo-result hidden></p>
+          </form>
+        </section></div>
+      </div>
+    </div>
+  </main>
+  <footer class="manual-footer">
+    <div class="container d-flex justify-content-between flex-wrap gap-2 py-3">
+      <span>Lab 8 · Bootstrap 5.3.3</span>
+      <a href="lab8-manual.html#examples">Back to examples</a>
+    </div>
+  </footer>
+  <script src="vendor/lab8-bootstrap.bundle.min.js"></script>
+  <script src="js/lab8-manual.js"></script>
+</body>
+</html>

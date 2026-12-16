@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Themed Bootstrap page | Bootstrap Lab 8</title>
+  <link rel="stylesheet" href="vendor/lab8-flatly.min.css">
+  <link rel="stylesheet" href="css/lab8-manual.css">
+  <link rel="stylesheet" href="css/lab8-flatly-theme.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable skip-link" href="#content">Skip to content</a>
+  <nav class="manual-nav" aria-label="Main navigation">
+    <div class="container d-flex align-items-center justify-content-between flex-wrap gap-2 py-3">
+      <a class="manual-brand" href="lab8-manual.html"><span class="manual-mark" aria-hidden="true">8</span> Lab 8 · Bootstrap</a>
+      <a class="manual-back" href="lab8-manual.html#examples">All examples</a>
+    </div>
+  </nav>
+  <main id="content" tabindex="-1">
+    <header class="manual-hero">
+      <div class="container py-5">
+        <p class="manual-kicker">LAB MODULE 8 · 8.7</p>
+        <h1 class="display-4 fw-bold">Themed Bootstrap page</h1>
+        <p class="manual-lead mb-0">This page uses a local copy of the Bootswatch Flatly theme and a separate CSS file for the brand color.</p>
+      </div>
+    </header>
+    <div class="container py-4 py-md-5">
+      <div class="row g-4 align-items-center" id="theme-demo">
+        <div class="col-md-6">
+          <h2 class="h3">Welcome to My Themed Website</h2>
+          <p>The downloaded theme supplies the Bootstrap styles. A custom stylesheet loaded after it changes the primary color.</p>
+          <button class="btn btn-primary" type="button" data-bs-toggle="collapse" data-bs-target="#theme-details" aria-expanded="false" aria-controls="theme-details">Show theme files</button>
+          <div class="collapse mt-3" id="theme-details">
+            <div class="example-panel">
+              <p class="mb-2"><strong>CSS:</strong> <code>vendor/lab8-flatly.min.css</code>, then <code>css/lab8-flatly-theme.css</code>.</p>
+              <p class="mb-0"><strong>JS:</strong> <code>vendor/lab8-bootstrap.bundle.min.js</code> handles the collapse.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6"><img class="img-fluid rounded-3" src="assets/lab8-coastal-campus.jpg" width="1376" height="768" alt="Sunlit walkway and palms at an illustrative coastal campus"></div>
+      </div>
+    </div>
+  </main>
+  <footer class="manual-footer">
+    <div class="container d-flex justify-content-between flex-wrap gap-2 py-3">
+      <span>Lab 8 · Bootstrap 5.3.3</span>
+      <a href="lab8-manual.html#examples">Back to examples</a>
+    </div>
+  </footer>
+  <script src="vendor/lab8-bootstrap.bundle.min.js"></script>
+  <script src="js/lab8-manual.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+/* Loaded after the downloaded Flatly theme. Update both color tokens together. */
+:root {
+  --bs-primary: #963e2d;
+  --bs-primary-rgb: 150, 62, 45;
+}
+.btn-primary {
+  --bs-btn-bg: #963e2d;
+  --bs-btn-border-color: #963e2d;
+  --bs-btn-hover-bg: #793224;
+  --bs-btn-hover-border-color: #793224;
+  --bs-btn-active-bg: #65291e;
+  --bs-btn-active-border-color: #65291e;
+  --bs-btn-focus-shadow-rgb: 150, 62, 45;
+}
+.manual-hero { background: linear-gradient(105deg, #682f26, #984536); }

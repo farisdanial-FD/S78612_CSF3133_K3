@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome to My Website | Bootstrap Lab 8</title>
+  <link rel="stylesheet" href="vendor/lab8-bootstrap.min.css">
+  <link rel="stylesheet" href="css/lab8-manual.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable skip-link" href="#content">Skip to content</a>
+  <nav class="navbar navbar-expand-lg sticky-top bg-dark" data-bs-theme="dark" aria-label="Example navigation">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#content">FutureTech Example</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#first-menu" aria-controls="first-menu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="first-menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#content">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="lab8-manual.html#examples">All examples</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main id="content" tabindex="-1">
+    <header class="manual-hero">
+      <div class="container py-5">
+        <p class="manual-kicker">LAB MODULE 8 · 8.3</p>
+        <h1 class="display-4 fw-bold">Welcome to My Website</h1>
+        <p class="manual-lead mb-0">Professional IT consulting services. This is the small one-page example from the manual, separate from the full FutureTech project in 8.8.</p>
+      </div>
+    </header>
+    <div class="container py-4 py-md-5">
+      <section id="about" class="example-panel mb-4" aria-labelledby="intro-title">
+        <h2 class="h3" id="intro-title">About us</h2>
+        <p class="mb-0">We’re a small fictional consultancy helping businesses plan and improve their technology.</p>
+      </section>
+      <section id="services" class="example-panel mb-4" aria-labelledby="services-title">
+        <h2 class="h3" id="services-title">Our services</h2>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">IT Strategy and Planning</li>
+          <li class="list-group-item">Cloud Solutions</li>
+          <li class="list-group-item">Cybersecurity Consulting</li>
+          <li class="list-group-item">Software Development</li>
+        </ul>
+      </section>
+      <section id="contact" class="example-panel" aria-labelledby="contact-title">
+        <h2 class="h3" id="contact-title">Contact us</h2>
+        <form data-demo-form novalidate>
+          <div class="mb-3">
+            <label for="first-name" class="form-label">Name</label>
+            <input type="text" class="form-control" id="first-name" required>
+            <div class="invalid-feedback">Enter a name.</div>
+          </div>
+          <div class="mb-3">
+            <label for="first-email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="first-email" placeholder="name@example.com" required>
+            <div class="invalid-feedback">Enter a valid email.</div>
+          </div>
+          <div class="mb-3">
+            <label for="first-message" class="form-label">Message</label>
+            <textarea class="form-control" id="first-message" rows="3" required></textarea>
+            <div class="invalid-feedback">Enter a message.</div>
+          </div>
+          <button class="btn btn-primary" type="submit">Submit</button>
+          <p class="alert alert-success mt-3 mb-0" role="status" data-demo-result hidden></p>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer class="manual-footer">
+    <div class="container d-flex justify-content-between flex-wrap gap-2 py-3">
+      <span>Lab 8 · Bootstrap 5.3.3</span>
+      <a href="lab8-manual.html#examples">Back to examples</a>
+    </div>
+  </footer>
+  <script src="vendor/lab8-bootstrap.bundle.min.js"></script>
+  <script src="js/lab8-manual.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+/* Keep the downloaded Zephyr theme intact; apply the FutureTech brand here. */
+:root {
+  --ft-ink: #172b23;
+  --ft-dark: #152820;
+  --ft-subtle: #476153;
+  --ft-signal: #dfef91;
+  --ft-paper: #f7f7ef;
+  --ft-line: #d4dfd2;
+  --bs-primary: #2b624c;
+  --bs-primary-rgb: 43, 98, 76;
+  --bs-body-bg: #f7f7ef;
+  --bs-body-color: #172b23;
+  --bs-body-font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+body { background: var(--ft-paper); color: var(--ft-ink); }
+main, #enquiry { scroll-margin-top: 5.2rem; }
+.skip-link { position: fixed; z-index: 1100; top: .5rem; left: .5rem; padding: .5rem 1rem; background: white; color: var(--ft-ink); }
+:focus-visible { outline: 3px solid #417f63; outline-offset: 3px; }
+
+/* Sticky navigation: use Bootstrap's collapse on smaller screens. */
+.ft-navbar[data-bs-theme="dark"] {
+  --bs-navbar-color: #e1e9db;
+  --bs-navbar-hover-color: #fff;
+  --bs-navbar-active-color: #dfef91;
+  --bs-navbar-brand-color: #f8faee;
+  --bs-navbar-brand-hover-color: #f8faee;
+  padding-block: .7rem;
+  background: var(--ft-dark);
+  border-bottom: 1px solid #3c5347;
+}
+.ft-navbar .navbar-brand { display: flex; align-items: center; gap: .65rem; margin: 0; padding: 0; font-weight: 780; line-height: 1; letter-spacing: -.04em; }
+.ft-navbar .navbar-brand img { flex: none; }
+.ft-navbar .navbar-brand small { display: block; margin-top: .3rem; font-size: .59rem; font-weight: 750; letter-spacing: .16em; }
+.ft-navbar .nav-link { font-size: .94rem; font-weight: 600; }
+.ft-navbar .nav-link.active { text-decoration: underline; text-underline-offset: .44em; }
+.ft-navbar :focus-visible, .ft-hero :focus-visible, .ft-footer :focus-visible { outline-color: var(--ft-signal); }
+
+/* Branded Bootstrap button variants. */
+.btn-signal {
+  --bs-btn-color: #172b23;
+  --bs-btn-bg: #dfef91;
+  --bs-btn-border-color: #dfef91;
+  --bs-btn-hover-color: #172b23;
+  --bs-btn-hover-bg: #f0f7b9;
+  --bs-btn-hover-border-color: #f0f7b9;
+  --bs-btn-active-color: #172b23;
+  --bs-btn-active-bg: #cbdf73;
+  --bs-btn-active-border-color: #cbdf73;
+  --bs-btn-focus-shadow-rgb: 223, 239, 145;
+  font-weight: 750;
+}
+.btn-forest {
+  --bs-btn-color: #fffef7;
+  --bs-btn-bg: #27543f;
+  --bs-btn-border-color: #27543f;
+  --bs-btn-hover-color: #fffef7;
+  --bs-btn-hover-bg: #32694f;
+  --bs-btn-hover-border-color: #32694f;
+  --bs-btn-active-color: #fffef7;
+  --bs-btn-active-bg: #1d402f;
+  --bs-btn-active-border-color: #1d402f;
+  --bs-btn-focus-shadow-rgb: 39, 84, 63;
+  font-weight: 750;
+}
+
+/* Hero and interior page titles use different densities, with a shared palette. */
+.ft-hero { padding: 4.8rem 0; color: #f9faf2; background: radial-gradient(ellipse at 84% 70%, #2d4a3b, #152820 65%); }
+.ft-hero h1, .inner-hero h1 { max-width: 11em; margin: .55rem 0 .85rem; font-size: clamp(2.55rem, 5.3vw, 5rem); font-weight: 750; letter-spacing: -.072em; line-height: .99; }
+.ft-hero h1 em { font-style: normal; color: var(--ft-signal); }
+.ft-kicker { margin-bottom: .55rem; color: #3c6653; font-size: .73rem; font-weight: 780; letter-spacing: .15em; }
+.hero-kicker { display: flex; align-items: center; gap: .5rem; color: var(--ft-signal); }
+.hero-kicker span, .hero-media-dot { width: .44rem; height: .44rem; border-radius: 50%; background: currentColor; flex: none; }
+.hero-lead { max-width: 31rem; margin-bottom: 1.4rem; color: #e1eae0; font-size: 1.1rem; }
+.ft-hero .btn-lg { font-size: 1rem; }
+/* Zephyr uses dark text for outline-light; restore contrast on the dark hero. */
+.ft-hero .btn-outline-light { color: #f9faf2; border-color: #c2d2c3; }
+.ft-hero .btn-outline-light:hover, .ft-hero .btn-outline-light:focus-visible, .ft-hero .btn-outline-light:active { color: #172b23; background: #f9faf2; border-color: #f9faf2; }
+.hero-media { position: relative; overflow: hidden; border: 1px solid #677961; border-radius: .9rem; background: #27392e; }
+.hero-media img { display: block; width: 100%; aspect-ratio: 7 / 5; object-fit: cover; }
+.hero-media figcaption { position: absolute; left: .65rem; bottom: .65rem; display: flex; align-items: center; gap: .45rem; padding: .42rem .57rem; border-radius: .3rem; background: #172b23; color: #eef6bc; font-size: .66rem; font-weight: 750; letter-spacing: .11em; }
+.inner-hero { padding: 3.6rem 0; border-bottom: 1px solid var(--ft-line); background: #e6eee3; }
+.inner-hero h1 { max-width: 100%; font-size: clamp(2.45rem, 4.8vw, 4.4rem); }
+
+/* Bootstrap grid and card components provide the structure. */
+.ft-section { padding: 4.1rem 0; }
+.ft-tint { background: #eef2e8; }
+.ft-narrow { max-width: 56rem; }
+.section-title { color: var(--ft-ink); font-size: clamp(1.9rem, 3.6vw, 3.1rem); font-weight: 750; letter-spacing: -.052em; line-height: 1.05; }
+.section-lead { max-width: 42rem; color: var(--ft-subtle); }
+.ft-card { --bs-card-bg: #fffefa; --bs-card-border-color: #d1ded1; --bs-card-border-radius: .67rem; }
+.ft-card .card-body { padding: 1.25rem; }
+.ft-card h3 { margin: .55rem 0 .4rem; font-weight: 740; letter-spacing: -.028em; }
+.ft-card p { color: var(--ft-subtle); }
+.step-label { display: inline-block; padding: .3rem .48rem; border-radius: .3rem; background: #e8f0dd; color: #315644; font-size: .67rem; font-weight: 760; letter-spacing: .09em; }
+.service-link { color: #235440; font-weight: 700; text-underline-offset: .22em; }
+.service-link:hover { color: #417a5f; }
+.ft-callout { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .85rem 1.2rem; padding: 1.35rem; border: 1px solid var(--ft-line); border-radius: .7rem; background: #eef3df; }
+.team-photo { display: block; width: 100%; border-radius: .82rem; border: 1px solid var(--ft-line); }
+.accordion { --bs-accordion-border-color: #cfdbcf; --bs-accordion-active-color: #193a2b; --bs-accordion-active-bg: #e0ecda; --bs-accordion-btn-focus-box-shadow: 0 0 0 .2rem rgba(43, 98, 76, .2); }
+.accordion-button { font-weight: 650; }
+
+/* Form styles leave the Bootstrap validation colors and icons available. */
+.contact-card { padding: 1.5rem; border: 1px solid var(--ft-line); border-radius: .7rem; background: #fffefa; }
+.contact-card .form-label { font-weight: 660; }
+.contact-card .form-control, .contact-card .form-select { min-width: 0; }
+.contact-note { display: inline-grid; gap: .18rem; padding: .7rem .85rem; border: 1px solid var(--ft-line); border-radius: .5rem; background: #ebf1e5; }
+.contact-note span { color: var(--ft-subtle); font-size: .89rem; }
+
+/* Footer and responsive spacing. */
+.ft-footer { padding: 2rem 0 1rem; background: var(--ft-dark); color: #d8e5da; font-size: .88rem; }
+.footer-name { color: #fffef5; font-size: 1.1rem; font-weight: 750; }
+.footer-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .5rem 1rem; }
+.footer-nav a { color: #edf4e8; text-underline-offset: .2em; }
+.footer-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1rem; margin-top: 1.25rem; padding-top: .8rem; border-top: 1px solid #3b5446; color: #cfded1; font-size: .81rem; }
+@media (max-width: 991.98px) {
+  .ft-navbar .navbar-collapse { padding: .6rem 0 .3rem; }
+  .ft-hero, .ft-section { padding: 3rem 0; }
+  .hero-media { max-width: 38rem; }
+}
+@media (max-width: 767.98px) {
+  .inner-hero { padding: 2.7rem 0; }
+  .contact-card { padding: 1rem; }
+  .footer-nav { justify-content: flex-start; }
+}

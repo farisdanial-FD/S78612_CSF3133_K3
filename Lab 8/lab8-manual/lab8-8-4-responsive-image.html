@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive image | Bootstrap Lab 8</title>
+  <link rel="stylesheet" href="vendor/lab8-bootstrap.min.css">
+  <link rel="stylesheet" href="css/lab8-manual.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable skip-link" href="#content">Skip to content</a>
+  <nav class="manual-nav" aria-label="Main navigation">
+    <div class="container d-flex align-items-center justify-content-between flex-wrap gap-2 py-3">
+      <a class="manual-brand" href="lab8-manual.html"><span class="manual-mark" aria-hidden="true">8</span> Lab 8 · Bootstrap</a>
+      <a class="manual-back" href="lab8-manual.html#examples">All examples</a>
+    </div>
+  </nav>
+  <main id="content" tabindex="-1">
+    <header class="manual-hero">
+      <div class="container py-5">
+        <p class="manual-kicker">LAB MODULE 8 · 8.4</p>
+        <h1 class="display-4 fw-bold">Responsive image</h1>
+        <p class="manual-lead mb-0">Resize the browser to see how img-fluid keeps a picture inside its parent while preserving its aspect ratio.</p>
+      </div>
+    </header>
+    <div class="container py-4 py-md-5">
+      <div class="row g-4 align-items-center">
+        <div class="col-md-7">
+          <figure class="example-panel mb-0">
+            <img class="img-fluid rounded-3" src="assets/lab8-coastal-campus.jpg" width="1376" height="768" alt="Coastal campus walkway shaded by columns, with palms and the sea beyond">
+            <figcaption class="mt-2 small text-body-secondary">An illustrative coastal campus photograph.</figcaption>
+          </figure>
+        </div>
+        <div class="col-md-5">
+          <h2 class="h3">What does <code>img-fluid</code> do?</h2>
+          <p>It applies <code>max-width: 100%</code> and <code>height: auto</code>. The image shrinks with its Bootstrap column without stretching.</p>
+          <p class="mb-0">The <code>alt</code> attribute describes the image. The width and height reserve the correct space before it loads.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="manual-footer">
+    <div class="container d-flex justify-content-between flex-wrap gap-2 py-3">
+      <span>Lab 8 · Bootstrap 5.3.3</span>
+      <a href="lab8-manual.html#examples">Back to examples</a>
+    </div>
+  </footer>
+  <script src="vendor/lab8-bootstrap.bundle.min.js"></script>
+  <script src="js/lab8-manual.js"></script>
+</body>
+</html>
