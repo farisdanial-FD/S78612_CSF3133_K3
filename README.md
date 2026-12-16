@@ -24,7 +24,7 @@ This repository contains HTML, CSS, and JavaScript coursework and lab exercises.
 - **78 lab assignment HTML pages** (Labs 1–8; excludes the main portfolio page)
 - **28 CSS stylesheets**
 - **20 JavaScript files**
-- **42 screenshots total**: 30 validation screenshots and 12 output screenshots (8 Lab 6 examples and 4 Lab 8 desktop/mobile previews)
+- **43 screenshots total**: 31 validation screenshots and 12 output screenshots (8 Lab 6 examples and 4 Lab 8 desktop/mobile previews)
 
 ## Lab Contents
 
@@ -32,7 +32,7 @@ This repository contains HTML, CSS, and JavaScript coursework and lab exercises.
 | :--- | :--- | :---: | :---: |
 | [`Lab 1/`](https://github.com/farisdanial-FD/S78612_CSF3133_K3/tree/main/Lab%201) | HTML fundamentals, document structure, lists, personal pages, and contact pages | 5 HTML | 5 validation screenshots |
 | [`Lab 2/`](https://github.com/farisdanial-FD/S78612_CSF3133_K3/tree/main/Lab%202) | Forms, tables, semantic elements, and advanced HTML exercises | 6 HTML | 2 validation screenshots |
-| [`Lab 3/`](https://github.com/farisdanial-FD/S78612_CSF3133_K3/tree/main/Lab%203) | Block and inline elements, divs, HTML entities, HTML5 inputs, and output elements | 10 HTML | 9 validation screenshots |
+| [`Lab 3/`](https://github.com/farisdanial-FD/S78612_CSF3133_K3/tree/main/Lab%203) | Block and inline elements, divs, HTML entities, HTML5 inputs, and output elements | 10 HTML | 10 validation screenshots |
 | [`Lab 4/`](https://github.com/farisdanial-FD/S78612_CSF3133_K3/tree/main/Lab%204) | CSS, page structure, navigation, video, Visit Terengganu, and e-Café Campus | 11 HTML + 3 CSS | 4 validation screenshots |
 | [`Lab 5/`](https://github.com/farisdanial-FD/S78612_CSF3133_K3/tree/main/Lab%205) | CSS styling, background images, navigation, tables, bookstore, food, and UMT website | 10 HTML + 4 CSS + 2 images | 4 validation screenshots |
 | [`Lab 6/`](https://github.com/farisdanial-FD/S78612_CSF3133_K3/tree/main/Lab%206) | JavaScript, DOM, events, forms, games, and a grade calculator | 14 HTML + 3 CSS + 8 JS | 8 output screenshots |
@@ -41,28 +41,16 @@ This repository contains HTML, CSS, and JavaScript coursework and lab exercises.
 
 ### Assignment Pages
 
-- **Lab 1:** `index.html`, `lab1.html`, `lab1_ExerA.html`, `lab1_ExerB.html`, `contact.html`
-- **Lab 2:** `lab2.html`, `lab2_ExerA.html`, `lab2_ExerB.html`, `form.html`, `semantic.html`, `table.html`
-- **Lab 3:** `lab3.html`, `lab3_ExerA.html`, `lab3_ExerB.html`, `intro5.html`, `block.html`, `div.html`, `entity.html`, `input5.html`, `inattribute5.html`, `output5.html`
-- **Lab 4:** `lab4.html`, `lab4_ExerA.html`, `lab4_ExerB.html`, `Class.html`, `Teks.html`, `structure.html`, `navigation.html`, `stail.html`, `stailID.html`, `stailLink.html`, `video.html`
-- **Lab 5:** `bgImage.html`, `external.html`, `food.html`, `inline.html`, `internal.html`, `link.html`, `navigation.html`, `shop.html`, `table.html`, `umt.html`
-- **Lab 6:** `changelight.html`, `datetimejs.html`, `disable-right-click.html`, `extjavascript.html`, `firstjs.html`, `firstjs-formatted.html`, `firstjs-6.4.html`, `form-validation.html`, `grade.html`, `guess-number.html`, `index.html`, `lab6_ExerA.html`, `multiplication-table.html`, `numeric-validation.html`
-- **Lab 7:** `transparent-image-text.html`, `form-on-image.html`, `side-navigation.html`, `slideshow.html`, `profile-card.html`, `progress-bar.html`, `collapsible.html`, `lab7_ExerA.html`, `lab7_ExerB.html`, `index.html`
-- **Lab 8:**
-  - **Bootstrap manual:**
-    - [`Lab 8/lab8-manual/lab8-manual.html`](Lab%208/lab8-manual/lab8-manual.html)
-    - [`Lab 8/lab8-manual/lab8-8-3-first-page.html`](Lab%208/lab8-manual/lab8-8-3-first-page.html)
-    - [`Lab 8/lab8-manual/lab8-8-4-responsive-image.html`](Lab%208/lab8-manual/lab8-8-4-responsive-image.html)
-    - [`Lab 8/lab8-manual/lab8-8-5-typography.html`](Lab%208/lab8-manual/lab8-8-5-typography.html)
-    - [`Lab 8/lab8-manual/lab8-8-6-forms.html`](Lab%208/lab8-manual/lab8-8-6-forms.html)
-    - [`Lab 8/lab8-manual/lab8-8-7-bootstrap-theme.html`](Lab%208/lab8-manual/lab8-8-7-bootstrap-theme.html)
-  - [`Lab 8/lab8_ExerA/index.html`](Lab%208/lab8_ExerA/index.html) — Pantai Permai Resort
-  - [`Lab 8/lab8_ExerB/store.html`](Lab%208/lab8_ExerB/store.html) — TechZone Student Store
-  - **FutureTech:**
-    - [`Lab 8/lab8_FutureTech/futuretech-home.html`](Lab%208/lab8_FutureTech/futuretech-home.html)
-    - [`Lab 8/lab8_FutureTech/futuretech-services.html`](Lab%208/lab8_FutureTech/futuretech-services.html)
-    - [`Lab 8/lab8_FutureTech/futuretech-about.html`](Lab%208/lab8_FutureTech/futuretech-about.html)
-    - [`Lab 8/lab8_FutureTech/futuretech-contact.html`](Lab%208/lab8_FutureTech/futuretech-contact.html)
+- **Lab 1:** `Lab 1/index.html`, `Lab 1/lab1.html`, `Lab 1/lab1_ExerA.html`, `Lab 1/lab1_ExerB.html`, `Lab 1/contact.html`
+- **Lab 2:** `Lab 2/lab2.html`, `Lab 2/lab2_ExerA.html`, `Lab 2/lab2_ExerB.html`, `Lab 2/form.html`, `Lab 2/semantic.html`, `Lab 2/table.html`
+- **Lab 3:** `Lab 3/lab3.html`, `Lab 3/lab3_ExerA.html`, `Lab 3/lab3_ExerB.html`, `Lab 3/intro5.html`, `Lab 3/block.html`, `Lab 3/div.html`, `Lab 3/entity.html`, `Lab 3/input5.html`, `Lab 3/inattribute5.html`, `Lab 3/output5.html`
+- **Lab 4:** `Lab 4/lab4.html`, `Lab 4/lab4_ExerA.html`, `Lab 4/lab4_ExerB.html`, `Lab 4/Class.html`, `Lab 4/Teks.html`, `Lab 4/structure.html`, `Lab 4/navigation.html`, `Lab 4/stail.html`, `Lab 4/stailID.html`, `Lab 4/stailLink.html`, `Lab 4/video.html`
+- **Lab 5:** `Lab 5/bgImage.html`, `Lab 5/external.html`, `Lab 5/food.html`, `Lab 5/inline.html`, `Lab 5/internal.html`, `Lab 5/link.html`, `Lab 5/navigation.html`, `Lab 5/shop.html`, `Lab 5/table.html`, `Lab 5/umt.html`
+- **Lab 6:** `Lab 6/changelight.html`, `Lab 6/datetimejs.html`, `Lab 6/disable-right-click.html`, `Lab 6/extjavascript.html`, `Lab 6/firstjs.html`, `Lab 6/firstjs-formatted.html`, `Lab 6/firstjs-6.4.html`, `Lab 6/form-validation.html`, `Lab 6/grade.html`, `Lab 6/guess-number.html`, `Lab 6/index.html`, `Lab 6/lab6_ExerA.html`, `Lab 6/multiplication-table.html`, `Lab 6/numeric-validation.html`
+- **Lab 7:** `Lab 7/transparent-image-text.html`, `Lab 7/form-on-image.html`, `Lab 7/side-navigation.html`, `Lab 7/slideshow.html`, `Lab 7/profile-card.html`, `Lab 7/progress-bar.html`, `Lab 7/collapsible.html`, `Lab 7/lab7_ExerA.html`, `Lab 7/lab7_ExerB.html`, `Lab 7/index.html`
+- **Lab 8:** `Lab 8/lab8-manual/lab8-manual.html`, `Lab 8/lab8-manual/lab8-8-3-first-page.html`, `Lab 8/lab8-manual/lab8-8-4-responsive-image.html`, `Lab 8/lab8-manual/lab8-8-5-typography.html`, `Lab 8/lab8-manual/lab8-8-6-forms.html`, `Lab 8/lab8-manual/lab8-8-7-bootstrap-theme.html`, `Lab 8/lab8_ExerA/index.html` (Pantai Permai Resort), `Lab 8/lab8_ExerB/store.html` (TechZone Student Store), `Lab 8/lab8_FutureTech/futuretech-home.html`, `Lab 8/lab8_FutureTech/futuretech-services.html`, `Lab 8/lab8_FutureTech/futuretech-about.html`, `Lab 8/lab8_FutureTech/futuretech-contact.html`
+
+Lab 3 now includes the Nu Html Checker screenshot `Lab 3/validation_inattribute5.png` for `inattribute5.html`; it reports no errors or warnings.
 
 Lab 4 includes the stylesheets `style.css`, `style_ExerA.css`, and `cafe.css`. Lab 5 includes `style.css`, `food.css`, `shop.css`, and `umt.css`, along with the image assets `books.jpg` and `header-bg.jpg`. Lab 5 validation screenshots (`validation_food_html.png`, `validation_food_css.png`, `validation_shop_html.png`, and `validation_shop_css.png`) are available in the portfolio gallery.
 
@@ -70,54 +58,11 @@ Lab 6 includes the stylesheets `game.css`, `grade.css`, and `style.css`, along w
 
 Lab 7 contains seven focused CSS and interaction exercises—transparent image text, image-backed forms, side navigation, slideshows, profile cards, progress bars, and collapsible sections—plus three larger pages: EcoKampus Volunteer Day, KampusFit Club, and Pesisir — Terengganu Field Notes. The folder includes 10 HTML pages, 10 CSS stylesheets, 6 JavaScript files, 16 JPG image assets, two updated Nu Html Checker screenshots reporting no errors or warnings for Exercises A and B, and the downloadable `Lab7_Project.zip` archive.
 
-### Lab 8 Supporting Files and Evidence
+Lab 8 includes eight stylesheets: `Lab 8/lab8-manual/css/lab8-flatly-theme.css`, `Lab 8/lab8-manual/css/lab8-manual.css`, `Lab 8/lab8-manual/vendor/lab8-bootstrap.min.css`, `Lab 8/lab8-manual/vendor/lab8-flatly.min.css`, `Lab 8/lab8_ExerA/css/theme.css`, `Lab 8/lab8_ExerB/css/theme.css`, `Lab 8/lab8_FutureTech/css/futuretech-theme.css`, and `Lab 8/lab8_FutureTech/vendor/futuretech-zephyr.min.css`. Its six JavaScript files are `Lab 8/lab8-manual/js/lab8-manual.js`, `Lab 8/lab8-manual/vendor/lab8-bootstrap.bundle.min.js`, `Lab 8/lab8_ExerA/js/theme.js`, `Lab 8/lab8_ExerB/js/store.js`, `Lab 8/lab8_FutureTech/js/futuretech.js`, and `Lab 8/lab8_FutureTech/vendor/futuretech-bootstrap.bundle.min.js`. Vendor license files are `Lab 8/lab8-manual/vendor/lab8-manual-licenses.txt` and `Lab 8/lab8_FutureTech/vendor/futuretech-vendor-licenses.txt`.
 
-All paths in this section are relative to the repository root.
+Lab 8's 13 JPG source assets are `Lab 8/lab8-manual/assets/lab8-coastal-campus.jpg`; `Lab 8/lab8_ExerA/assets/permai-chalet.jpg`, `Lab 8/lab8_ExerA/assets/permai-deluxe.jpg`, `Lab 8/lab8_ExerA/assets/permai-garden.jpg`, `Lab 8/lab8_ExerA/assets/permai-pool.jpg`, `Lab 8/lab8_ExerA/assets/permai-sunrise.jpg`, and `Lab 8/lab8_ExerA/assets/permai-table.jpg`; `Lab 8/lab8_ExerB/assets/techzone-desk.jpg`, `Lab 8/lab8_ExerB/assets/techzone-hub.jpg`, `Lab 8/lab8_ExerB/assets/techzone-mouse.jpg`, and `Lab 8/lab8_ExerB/assets/techzone-stand.jpg`; and `Lab 8/lab8_FutureTech/assets/futuretech-hero.jpg` and `Lab 8/lab8_FutureTech/assets/futuretech-team.jpg`. The FutureTech SVG logo is `Lab 8/lab8_FutureTech/assets/futuretech-mark.svg`.
 
-**Stylesheets:**
-
-- [`Lab 8/lab8-manual/css/lab8-flatly-theme.css`](Lab%208/lab8-manual/css/lab8-flatly-theme.css)
-- [`Lab 8/lab8-manual/css/lab8-manual.css`](Lab%208/lab8-manual/css/lab8-manual.css)
-- [`Lab 8/lab8-manual/vendor/lab8-bootstrap.min.css`](Lab%208/lab8-manual/vendor/lab8-bootstrap.min.css)
-- [`Lab 8/lab8-manual/vendor/lab8-flatly.min.css`](Lab%208/lab8-manual/vendor/lab8-flatly.min.css)
-- [`Lab 8/lab8_ExerA/css/theme.css`](Lab%208/lab8_ExerA/css/theme.css)
-- [`Lab 8/lab8_ExerB/css/theme.css`](Lab%208/lab8_ExerB/css/theme.css)
-- [`Lab 8/lab8_FutureTech/css/futuretech-theme.css`](Lab%208/lab8_FutureTech/css/futuretech-theme.css)
-- [`Lab 8/lab8_FutureTech/vendor/futuretech-zephyr.min.css`](Lab%208/lab8_FutureTech/vendor/futuretech-zephyr.min.css)
-
-**JavaScript:**
-
-- [`Lab 8/lab8-manual/js/lab8-manual.js`](Lab%208/lab8-manual/js/lab8-manual.js)
-- [`Lab 8/lab8-manual/vendor/lab8-bootstrap.bundle.min.js`](Lab%208/lab8-manual/vendor/lab8-bootstrap.bundle.min.js)
-- [`Lab 8/lab8_ExerA/js/theme.js`](Lab%208/lab8_ExerA/js/theme.js)
-- [`Lab 8/lab8_ExerB/js/store.js`](Lab%208/lab8_ExerB/js/store.js)
-- [`Lab 8/lab8_FutureTech/js/futuretech.js`](Lab%208/lab8_FutureTech/js/futuretech.js)
-- [`Lab 8/lab8_FutureTech/vendor/futuretech-bootstrap.bundle.min.js`](Lab%208/lab8_FutureTech/vendor/futuretech-bootstrap.bundle.min.js)
-
-**Vendor license files:** [`Lab 8/lab8-manual/vendor/lab8-manual-licenses.txt`](Lab%208/lab8-manual/vendor/lab8-manual-licenses.txt) and [`Lab 8/lab8_FutureTech/vendor/futuretech-vendor-licenses.txt`](Lab%208/lab8_FutureTech/vendor/futuretech-vendor-licenses.txt).
-
-**Image assets:**
-
-- Bootstrap manual: [`Lab 8/lab8-manual/assets/lab8-coastal-campus.jpg`](Lab%208/lab8-manual/assets/lab8-coastal-campus.jpg)
-- Pantai Permai Resort: `Lab 8/lab8_ExerA/assets/` — `permai-chalet.jpg`, `permai-deluxe.jpg`, `permai-garden.jpg`, `permai-pool.jpg`, `permai-sunrise.jpg`, and `permai-table.jpg`
-- TechZone: `Lab 8/lab8_ExerB/assets/` — `techzone-desk.jpg`, `techzone-hub.jpg`, `techzone-mouse.jpg`, and `techzone-stand.jpg`
-- FutureTech: `Lab 8/lab8_FutureTech/assets/` — `futuretech-hero.jpg`, `futuretech-team.jpg`, and [`futuretech-mark.svg`](Lab%208/lab8_FutureTech/assets/futuretech-mark.svg)
-
-There are 13 JPG source images and one SVG logo. The additional four JPGs below are desktop/mobile evidence previews.
-
-**Validation screenshots:**
-
-- [`Lab 8/lab8_ExerA/bukti/validation_index_html.png`](Lab%208/lab8_ExerA/bukti/validation_index_html.png) — Pantai Permai Resort HTML; no errors or warnings.
-- [`Lab 8/lab8_ExerA/bukti/validation_theme_css.png`](Lab%208/lab8_ExerA/bukti/validation_theme_css.png) — Resort CSS; no errors found, with 6 validator warnings.
-- [`Lab 8/lab8_ExerB/bukti/validation_store_html.png`](Lab%208/lab8_ExerB/bukti/validation_store_html.png) — TechZone HTML; no errors or warnings.
-- [`Lab 8/lab8_ExerB/bukti/validation_theme_css.png`](Lab%208/lab8_ExerB/bukti/validation_theme_css.png) — TechZone CSS; no errors found, with 3 validator warnings.
-
-**Desktop and mobile page previews:**
-
-- Pantai Permai Resort: [`Lab 8/lab8_ExerA/bukti/lab8-a-desktop.jpg`](Lab%208/lab8_ExerA/bukti/lab8-a-desktop.jpg) and [`Lab 8/lab8_ExerA/bukti/lab8-a-mobile.jpg`](Lab%208/lab8_ExerA/bukti/lab8-a-mobile.jpg)
-- TechZone: [`Lab 8/lab8_ExerB/bukti/lab8-b-desktop.jpg`](Lab%208/lab8_ExerB/bukti/lab8-b-desktop.jpg) and [`Lab 8/lab8_ExerB/bukti/lab8-b-mobile.jpg`](Lab%208/lab8_ExerB/bukti/lab8-b-mobile.jpg)
-
-Lab 3 does not yet have a validation screenshot for `inattribute5.html`.
+The Lab 8 validation screenshots are `Lab 8/lab8_ExerA/bukti/validation_index_html.png`, `Lab 8/lab8_ExerA/bukti/validation_theme_css.png`, `Lab 8/lab8_ExerB/bukti/validation_store_html.png`, and `Lab 8/lab8_ExerB/bukti/validation_theme_css.png`. The HTML checks report no errors or warnings; both CSS checks report no errors (six Resort warnings and three TechZone warnings). Responsive output previews are `Lab 8/lab8_ExerA/bukti/lab8-a-desktop.jpg`, `Lab 8/lab8_ExerA/bukti/lab8-a-mobile.jpg`, `Lab 8/lab8_ExerB/bukti/lab8-b-desktop.jpg`, and `Lab 8/lab8_ExerB/bukti/lab8-b-mobile.jpg`.
 
 ## Technologies
 
